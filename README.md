@@ -6,14 +6,14 @@
 >
 > Beyond71 explores how imagined alternatives can become testable hypotheses, then examines which ones deserve our trust.
 
-[Live demo](https://tomd-labs.github.io/beyond71/demo/) · [Latest experiment](docs/cafe-experiment.md) · [Research roadmap](docs/roadmap.md) · [Join the discussion](https://github.com/tomd-labs/beyond71/discussions/4)
+[Live demo](https://tomd-labs.github.io/beyond71/demo/) · [Latest experiment](docs/escape-experiment.md) · [Research roadmap](docs/roadmap.md) · [Join the discussion](https://github.com/tomd-labs/beyond71/discussions/4)
 
 ## Start here
 
 | I want to… | Go here |
 | --- | --- |
 | Try the idea in my browser | [Interactive experience lab](https://tomd-labs.github.io/beyond71/demo/) |
-| See what actually worked (and what did not) | [Synthetic café experiment](docs/cafe-experiment.md) and [raw paired results](examples/cafe-benchmark.json) |
+| See what actually worked (and what did not) | [The Last 71 Seconds](docs/escape-experiment.md) and [synthetic café experiment](docs/cafe-experiment.md) |
 | Reproduce the experiments | [Three-minute quickstart](#three-minute-quickstart) |
 | Help build the next experiment | [Experiment challenge](docs/experiment-challenge.md), [contributing guide](CONTRIBUTING.md), [uncertainty calibration issue](https://github.com/tomd-labs/beyond71/issues/3) |
 
@@ -38,7 +38,19 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 - A dependency-free browser demo with reproducible seeded interactions and JSON export. Open `docs/demo/index.html` directly or use a static server.
 - A growing regression test suite and contributor-oriented research roadmap.
 
-## New experiment: everyday decisions and artificial imagination
+## New experiment: The Last 71 Seconds
+
+[Explore the compositional improvisation benchmark](docs/escape-experiment.md). There is no scripted solution: the agent generates combinations of available abstract symbols and learns from their actual simulated effects. All four policies share the same time and resource budgets. A horizon variant forecasts future access loss from public dynamics and compares two moves rather than one.
+
+Across 100 held-out paired worlds per condition, immediate imagination solved 84% stationary and 68% drift worlds (feedback-only: 38% and 25%), but only 30% noisy worlds (feedback-only: 37%). The horizon variant did not improve aggregate success. These results test a limited synthetic mechanism, not real emergency survival or general intelligence.
+
+```bash
+python3 -m project71.escape --seed 81000 --trials 100 --output reports/escape.json
+```
+
+[Raw results](examples/escape-benchmark.json) · [Method, controls, limitations](docs/escape-experiment.md)
+
+## Previous experiment: everyday decisions and artificial imagination
 
 [Explore the synthetic café inventory study](docs/cafe-experiment.md) for [issue #1](https://github.com/tomd-labs/beyond71/issues/1). It compares the existing adaptive policy, an expanded menu, and the exact same expanded menu plus imagined predictions. All three get the same held-out demand schedule and one recorded action per day. Across 100 paired drift trials, imagination improved mean utility by just +0.00262 against the equally sized expanded policy; the narrower baseline still performed better overall. Stationary and noisy controls reveal the cost and limits of extra choices.
 

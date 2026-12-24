@@ -9,7 +9,7 @@ Intelligence Through Experience is the research direction, not a claim that the 
 | v0.1 (completed) | Paired contextual decision benchmark, static and experience-adaptive agents | Deterministic synthetic trials, stationary control, tests |
 | v0.2 (completed) | Local visual experiment report, context-sensitive benefit/hazard example, versioned JSON substrate | Report command, repeated-context tests, semantic validation and replay |
 | v0.3 (proposed) | Change-sensitive memory and stronger baselines | Held-out scenario family; random and tuned-static comparator; report where each wins |
-| v0.4 (partial research prototype) | Generate constrained candidate actions and counterfactual hypotheses | [Café experiment](cafe-experiment.md) tests counterfactual ranking with matched menus; novel action generation and independent validation remain proposed |
+| v0.4 (partial research prototype) | Generate constrained candidate actions and counterfactual hypotheses | [Café experiment](cafe-experiment.md) tests counterfactual ranking with matched menus; [The Last 71 Seconds](escape-experiment.md) tests bounded compositional generation and two-step foresight; independent validation remains proposed |
 | v0.5 (proposed) | Independent evidence and temporal calibration | Source provenance, uncertainty calibration, invalidation and contradiction tests; no claims from synthetic evidence alone |
 | Future research | Experience-driven, multi-domain contextual adaptation | Independent reproducibility, explicit failure modes, safety constraints, ethically obtained evaluation data |
 

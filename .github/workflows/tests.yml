@@ -20,6 +20,7 @@ jobs:
       - run: python -m project71.report --trials 5 --steps 20 --long-steps 40 --output reports/ci.html --svg reports/ci.svg
       - run: python -m project71.experience examples/experience-v1.json
       - run: python -m project71.cafe --seed 7000 --trials 3 --days 20 --output reports/cafe-ci.json
+      - run: python -m project71.escape --seed 71000 --trials 3 --output reports/escape-ci.json
   browser-demo:
     runs-on: ubuntu-latest
     steps:
