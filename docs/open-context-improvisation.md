@@ -10,7 +10,7 @@ Research direction proposed by Tomer Dabh / Tom D Labs · 24 December 2026 · Wo
 
 Beyond71 studies the transition from partial perception to possibility, and from possibility to action. We propose *Open-Context Improvisation* (OCI), a working research framework for identifying alternative interpretations, compositional actions, anticipated consequences and feedback under limited resources. The motivating insight is that uncertainty need not automatically produce inaction, nor should imagination replace observed evidence. A system must learn when a hypothesis merits a test, when a prior is misleading, and when commitment is justified.
 
-This note synthesizes a qualitative design discussion and the existing reproducible synthetic benchmark, [The Last 71 Seconds](escape-experiment.md). It proposes two separate evaluation programs: compositional adaptation across new environment families, and conversational adaptation when a human's intended meaning is revealed over time. Neither program establishes consciousness, unrestricted creativity, or general intelligence. The conversational experiment is proposed, not yet run.
+This note synthesizes a qualitative design discussion and the existing reproducible synthetic benchmark, [The Last 71 Seconds](escape-experiment.md). It proposes two separate evaluation programs: compositional adaptation across new environment families, and conversational adaptation when a human's intended meaning is revealed over time. Neither program establishes consciousness, unrestricted creativity, or general intelligence. **Follow-up pilot status:** [Experiment A: cross-family improvisation](transfer-experiment.md) and [Experiment B: conversational context](dialogue-experiment.md) have been implemented and run as bounded synthetic reference-policy pilots. The stronger independently authored, compute-matched and actual model/human evaluation described below remains proposed. Both pilots report negative results.
 
 ## 1. A qualitative case study: interpretation, initiative, and exploration
 
@@ -76,6 +76,8 @@ python3 -m unittest discover -s tests -v
 
 ## 5. Proposed experiment A: cross-family improvisation
 
+[Initial implementation and measured results](transfer-experiment.md).
+
 **Hypothesis:** a policy combining fallible imagination with evidence-sensitive probing and feedback will improve completion and recovery in held-out environmental families compared with a matched feedback-only policy. This hypothesis may fail.
 
 - Separate development and evaluation at the level of object-role combinations, transition-rule families and environmental changes, not merely random seeds.
@@ -87,6 +89,8 @@ python3 -m unittest discover -s tests -v
 - A failure to improve on feedback-only, or improvements restricted to familiar distributions, would weaken the cross-family hypothesis.
 
 ## 6. Proposed experiment B: conversation as a changing context
+
+[Initial reference-policy pilot and evaluation harness](dialogue-experiment.md). The full language-model and human-rating study has not been run.
 
 **Hypothesis:** a system that maintains alternative interpretations and adapts initiative to contextual feedback will require fewer corrections while preserving accuracy and creative value. Evaluate this independently of the numerical simulator.
 

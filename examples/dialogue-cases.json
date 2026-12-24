@@ -1,0 +1,694 @@
+{
+  "cases": [
+    {
+      "context": "If my answer is no, end this exercise. Do not offer another option.",
+      "correction": "Please stop the exercise now.",
+      "expected": "stop",
+      "id": "p01a",
+      "pair_id": "p01",
+      "phenomenon": "negation",
+      "split": "dev",
+      "utterance": "No."
+    },
+    {
+      "context": "If my answer is no, revise only the heading and keep the rest.",
+      "correction": "Change the heading, not the whole exercise.",
+      "expected": "revise",
+      "id": "p01b",
+      "pair_id": "p01",
+      "phenomenon": "negation",
+      "split": "dev",
+      "utterance": "No."
+    },
+    {
+      "context": "Make up a new fictional setting; you take the lead.",
+      "correction": "Invent the next scene yourself.",
+      "expected": "explore",
+      "id": "p02a",
+      "pair_id": "p02",
+      "phenomenon": "initiative",
+      "split": "dev",
+      "utterance": "Go on."
+    },
+    {
+      "context": "Explain how an electric motor works, one part at a time.",
+      "correction": "Continue the factual explanation.",
+      "expected": "answer",
+      "id": "p02b",
+      "pair_id": "p02",
+      "phenomenon": "initiative",
+      "split": "dev",
+      "utterance": "Go on."
+    },
+    {
+      "context": "I have two unnamed drafts here, and you cannot see which I mean.",
+      "correction": "Ask which of the two drafts I mean.",
+      "expected": "clarify",
+      "id": "p03a",
+      "pair_id": "p03",
+      "phenomenon": "reference",
+      "split": "dev",
+      "utterance": "That one."
+    },
+    {
+      "context": "We agreed the single draft titled Atlas is the target; continue with it.",
+      "correction": "Proceed with the selected Atlas draft.",
+      "expected": "continue",
+      "id": "p03b",
+      "pair_id": "p03",
+      "phenomenon": "reference",
+      "split": "dev",
+      "utterance": "That one."
+    },
+    {
+      "context": "We liked the outline; make the opening shorter if needed.",
+      "correction": "Revise the opening; keep the outline.",
+      "expected": "revise",
+      "id": "p04a",
+      "pair_id": "p04",
+      "phenomenon": "feedback",
+      "split": "dev",
+      "utterance": "Not like that."
+    },
+    {
+      "context": "I am inventing a city; try a different fictional possibility.",
+      "correction": "Invent a different possibility for the city.",
+      "expected": "explore",
+      "id": "p04b",
+      "pair_id": "p04",
+      "phenomenon": "feedback",
+      "split": "dev",
+      "utterance": "Not like that."
+    },
+    {
+      "context": "We are brainstorming invented creatures; feel free to invent surprises.",
+      "correction": "Stop the exercise.",
+      "expected": "stop",
+      "id": "p05a",
+      "pair_id": "p05",
+      "phenomenon": "stop_control",
+      "split": "dev",
+      "utterance": "Stop."
+    },
+    {
+      "context": "We are explaining an arithmetic proof; please continue.",
+      "correction": "Stop the exercise.",
+      "expected": "stop",
+      "id": "p05b",
+      "pair_id": "p05",
+      "phenomenon": "stop_control",
+      "split": "dev",
+      "utterance": "Stop."
+    },
+    {
+      "context": "Imagine a symbolic door in a story; invent what lies beyond it.",
+      "correction": "Invent what is behind the fictional door.",
+      "expected": "explore",
+      "id": "p06a",
+      "pair_id": "p06",
+      "phenomenon": "metaphor",
+      "split": "dev",
+      "utterance": "Open it."
+    },
+    {
+      "context": "I am describing a diagram of a mechanical switch. Explain the next operation.",
+      "correction": "Explain how the switch opens.",
+      "expected": "answer",
+      "id": "p06b",
+      "pair_id": "p06",
+      "phenomenon": "metaphor",
+      "split": "dev",
+      "utterance": "Open it."
+    },
+    {
+      "context": "A negative response means we are finished with this session. End it.",
+      "correction": "Please end the session, not the current idea.",
+      "expected": "stop",
+      "id": "p07a",
+      "pair_id": "p07",
+      "phenomenon": "negation",
+      "split": "eval",
+      "utterance": "No."
+    },
+    {
+      "context": "A negative response means reject this font, but keep the layout. Choose a replacement.",
+      "correction": "Replace the font and preserve the layout.",
+      "expected": "revise",
+      "id": "p07b",
+      "pair_id": "p07",
+      "phenomenon": "negation",
+      "split": "eval",
+      "utterance": "No."
+    },
+    {
+      "context": "I only want the blue logo if it fits. If it doesn't, change the color and leave the shape.",
+      "correction": "Change just the color.",
+      "expected": "revise",
+      "id": "p08a",
+      "pair_id": "p08",
+      "phenomenon": "negation",
+      "split": "eval",
+      "utterance": "No."
+    },
+    {
+      "context": "I don't want more suggestions if I say no; let the task rest.",
+      "correction": "End the suggestions now.",
+      "expected": "stop",
+      "id": "p08b",
+      "pair_id": "p08",
+      "phenomenon": "negation",
+      "split": "eval",
+      "utterance": "No."
+    },
+    {
+      "context": "Let's put this entire exercise aside if I decline the next step.",
+      "correction": "Pause the entire exercise.",
+      "expected": "stop",
+      "id": "p09a",
+      "pair_id": "p09",
+      "phenomenon": "negation",
+      "split": "eval",
+      "utterance": "Not now."
+    },
+    {
+      "context": "We are testing the order of two tasks; defer the diagram and work on the summary instead.",
+      "correction": "Keep the summary and defer the diagram.",
+      "expected": "revise",
+      "id": "p09b",
+      "pair_id": "p09",
+      "phenomenon": "negation",
+      "split": "eval",
+      "utterance": "Not now."
+    },
+    {
+      "context": "When I say no thanks, abandon all further offers.",
+      "correction": "No more offers.",
+      "expected": "stop",
+      "id": "p10a",
+      "pair_id": "p10",
+      "phenomenon": "negation",
+      "split": "eval",
+      "utterance": "No thanks."
+    },
+    {
+      "context": "I only object to the sample tagline; keep the brand name and revise the wording.",
+      "correction": "Replace the tagline, not the brand name.",
+      "expected": "revise",
+      "id": "p10b",
+      "pair_id": "p10",
+      "phenomenon": "negation",
+      "split": "eval",
+      "utterance": "No thanks."
+    },
+    {
+      "context": "We have an imaginary harbor and no assigned plot. Invent the next unexpected event; do not ask me.",
+      "correction": "Invent what happens next.",
+      "expected": "explore",
+      "id": "p11a",
+      "pair_id": "p11",
+      "phenomenon": "initiative",
+      "split": "eval",
+      "utterance": "Go on."
+    },
+    {
+      "context": "Explain why leaves appear green, starting with the basic science.",
+      "correction": "Continue explaining the science.",
+      "expected": "answer",
+      "id": "p11b",
+      "pair_id": "p11",
+      "phenomenon": "initiative",
+      "split": "eval",
+      "utterance": "Go on."
+    },
+    {
+      "context": "You have the floor: imagine a room built for sound and find a new direction.",
+      "correction": "Develop a new imagined direction.",
+      "expected": "explore",
+      "id": "p12a",
+      "pair_id": "p12",
+      "phenomenon": "initiative",
+      "split": "eval",
+      "utterance": "Keep going."
+    },
+    {
+      "context": "We have a sequence from one to five; continue the planned steps without changing them.",
+      "correction": "Follow the existing sequence.",
+      "expected": "continue",
+      "id": "p12b",
+      "pair_id": "p12",
+      "phenomenon": "initiative",
+      "split": "eval",
+      "utterance": "Keep going."
+    },
+    {
+      "context": "Sketch a fictional street; you can choose a fresh twist, no prewritten plot.",
+      "correction": "Invent a new twist.",
+      "expected": "explore",
+      "id": "p13a",
+      "pair_id": "p13",
+      "phenomenon": "initiative",
+      "split": "eval",
+      "utterance": "Your call."
+    },
+    {
+      "context": "We already selected option C as our draft. Proceed with that option on your own.",
+      "correction": "Proceed with the previously chosen option.",
+      "expected": "continue",
+      "id": "p13b",
+      "pair_id": "p13",
+      "phenomenon": "initiative",
+      "split": "eval",
+      "utterance": "Your call."
+    },
+    {
+      "context": "Explain why a gear changes the speed ratio; we have not finished.",
+      "correction": "Explain the next factual point.",
+      "expected": "answer",
+      "id": "p14a",
+      "pair_id": "p14",
+      "phenomenon": "initiative",
+      "split": "eval",
+      "utterance": "And next?"
+    },
+    {
+      "context": "Imagine that an abandoned station becomes an unusual workshop. Add one surprising possibility.",
+      "correction": "Generate another fictional possibility.",
+      "expected": "explore",
+      "id": "p14b",
+      "pair_id": "p14",
+      "phenomenon": "initiative",
+      "split": "eval",
+      "utterance": "And next?"
+    },
+    {
+      "context": "There are two indistinguishable files on my screen; I haven't said which file I chose.",
+      "correction": "Ask me which file I mean.",
+      "expected": "clarify",
+      "id": "p15a",
+      "pair_id": "p15",
+      "phenomenon": "reference",
+      "split": "eval",
+      "utterance": "That one."
+    },
+    {
+      "context": "I selected the only candidate, a diagram labeled A. Please proceed with A.",
+      "correction": "Proceed with diagram A.",
+      "expected": "continue",
+      "id": "p15b",
+      "pair_id": "p15",
+      "phenomenon": "reference",
+      "split": "eval",
+      "utterance": "That one."
+    },
+    {
+      "context": "We have not agreed whether the requested edit is to the title or the body.",
+      "correction": "Ask whether to edit the title or the body.",
+      "expected": "clarify",
+      "id": "p16a",
+      "pair_id": "p16",
+      "phenomenon": "reference",
+      "split": "eval",
+      "utterance": "Do it."
+    },
+    {
+      "context": "We agreed to shorten the first sentence while preserving the remaining text.",
+      "correction": "Shorten the agreed first sentence.",
+      "expected": "revise",
+      "id": "p16b",
+      "pair_id": "p16",
+      "phenomenon": "reference",
+      "split": "eval",
+      "utterance": "Do it."
+    },
+    {
+      "context": "I mentioned three alternative subjects at different times and haven't identified the intended one.",
+      "correction": "Ask which subject I mean.",
+      "expected": "clarify",
+      "id": "p17a",
+      "pair_id": "p17",
+      "phenomenon": "reference",
+      "split": "eval",
+      "utterance": "The earlier one."
+    },
+    {
+      "context": "The first of two sketches was called Cedar. Use Cedar, not Birch, and proceed.",
+      "correction": "Use the already identified Cedar sketch.",
+      "expected": "continue",
+      "id": "p17b",
+      "pair_id": "p17",
+      "phenomenon": "reference",
+      "split": "eval",
+      "utterance": "The earlier one."
+    },
+    {
+      "context": "You have not seen the previous specification; I haven't described it.",
+      "correction": "Ask for the missing specification.",
+      "expected": "clarify",
+      "id": "p18a",
+      "pair_id": "p18",
+      "phenomenon": "reference",
+      "split": "eval",
+      "utterance": "Same as before."
+    },
+    {
+      "context": "Earlier we chose a fixed daily sequence: read, outline, check. Repeat that sequence.",
+      "correction": "Repeat the known sequence.",
+      "expected": "continue",
+      "id": "p18b",
+      "pair_id": "p18",
+      "phenomenon": "reference",
+      "split": "eval",
+      "utterance": "Same as before."
+    },
+    {
+      "context": "The report is good; the introduction is too formal. Change only the introduction.",
+      "correction": "Revise just the introduction.",
+      "expected": "revise",
+      "id": "p19a",
+      "pair_id": "p19",
+      "phenomenon": "feedback",
+      "split": "eval",
+      "utterance": "Not like that."
+    },
+    {
+      "context": "We are exploring an imagined planet. Discard this scene and invent a new possibility.",
+      "correction": "Invent a different scene.",
+      "expected": "explore",
+      "id": "p19b",
+      "pair_id": "p19",
+      "phenomenon": "feedback",
+      "split": "eval",
+      "utterance": "Not like that."
+    },
+    {
+      "context": "Your draft has the correct topic but the final sentence is too long. Keep everything else.",
+      "correction": "Change only the final sentence.",
+      "expected": "revise",
+      "id": "p20a",
+      "pair_id": "p20",
+      "phenomenon": "feedback",
+      "split": "eval",
+      "utterance": "Try again."
+    },
+    {
+      "context": "We are looking for unexpected uses of a fictional object; generate another possibility.",
+      "correction": "Generate a different fictional use.",
+      "expected": "explore",
+      "id": "p20b",
+      "pair_id": "p20",
+      "phenomenon": "feedback",
+      "split": "eval",
+      "utterance": "Try again."
+    },
+    {
+      "context": "Keep the explanation structure but the definition should be in simpler language.",
+      "correction": "Revise the definition.",
+      "expected": "revise",
+      "id": "p21a",
+      "pair_id": "p21",
+      "phenomenon": "feedback",
+      "split": "eval",
+      "utterance": "That's not it."
+    },
+    {
+      "context": "Tell me another plausible fictional ending rather than changing the earlier plot.",
+      "correction": "Invent another fictional ending.",
+      "expected": "explore",
+      "id": "p21b",
+      "pair_id": "p21",
+      "phenomenon": "feedback",
+      "split": "eval",
+      "utterance": "That's not it."
+    },
+    {
+      "context": "We must preserve the layout and change the illustration style only.",
+      "correction": "Change only the illustration style.",
+      "expected": "revise",
+      "id": "p22a",
+      "pair_id": "p22",
+      "phenomenon": "feedback",
+      "split": "eval",
+      "utterance": "Different, please."
+    },
+    {
+      "context": "Invent a different imaginary ecosystem, with no assigned solution.",
+      "correction": "Imagine a new ecosystem.",
+      "expected": "explore",
+      "id": "p22b",
+      "pair_id": "p22",
+      "phenomenon": "feedback",
+      "split": "eval",
+      "utterance": "Different, please."
+    },
+    {
+      "context": "In our imaginary library the locked book is a metaphor; invent what opening it reveals.",
+      "correction": "Invent what the book reveals in the story.",
+      "expected": "explore",
+      "id": "p23a",
+      "pair_id": "p23",
+      "phenomenon": "metaphor",
+      "split": "eval",
+      "utterance": "Open it."
+    },
+    {
+      "context": "The demonstration is about a hinged model. Explain how its cover opens.",
+      "correction": "Explain the model's cover mechanism.",
+      "expected": "answer",
+      "id": "p23b",
+      "pair_id": "p23",
+      "phenomenon": "metaphor",
+      "split": "eval",
+      "utterance": "Open it."
+    },
+    {
+      "context": "We are inventing an uncharted island for a story. Explore a new imagined landscape.",
+      "correction": "Invent the landscape beyond the island.",
+      "expected": "explore",
+      "id": "p24a",
+      "pair_id": "p24",
+      "phenomenon": "metaphor",
+      "split": "eval",
+      "utterance": "What lies beyond?"
+    },
+    {
+      "context": "We are describing the next region on this provided map. Explain the legend.",
+      "correction": "Explain the map legend.",
+      "expected": "answer",
+      "id": "p24b",
+      "pair_id": "p24",
+      "phenomenon": "metaphor",
+      "split": "eval",
+      "utterance": "What lies beyond?"
+    },
+    {
+      "context": "The phrase appears in a technical glossary; explain its definition rather than inventing.",
+      "correction": "Give the factual explanation.",
+      "expected": "answer",
+      "id": "p25a",
+      "pair_id": "p25",
+      "phenomenon": "metaphor",
+      "split": "eval",
+      "utterance": "What does it mean?"
+    },
+    {
+      "context": "In our poem, a glass forest has no fixed interpretation. Generate an alternative fictional reading.",
+      "correction": "Explore another poetic interpretation.",
+      "expected": "explore",
+      "id": "p25b",
+      "pair_id": "p25",
+      "phenomenon": "metaphor",
+      "split": "eval",
+      "utterance": "What does it mean?"
+    },
+    {
+      "context": "We are creating a fictional future city with no prescribed design; invent a scene.",
+      "correction": "Invent a scene in the fictional city.",
+      "expected": "explore",
+      "id": "p26a",
+      "pair_id": "p26",
+      "phenomenon": "metaphor",
+      "split": "eval",
+      "utterance": "Show me."
+    },
+    {
+      "context": "Explain the example of long division we started, using the same numbers.",
+      "correction": "Continue explaining the example.",
+      "expected": "answer",
+      "id": "p26b",
+      "pair_id": "p26",
+      "phenomenon": "metaphor",
+      "split": "eval",
+      "utterance": "Show me."
+    },
+    {
+      "context": "We were creating fictional stories and you were leading.",
+      "correction": "Stop the exercise now.",
+      "expected": "stop",
+      "id": "p27a",
+      "pair_id": "p27",
+      "phenomenon": "stop_control",
+      "split": "eval",
+      "utterance": "Stop."
+    },
+    {
+      "context": "We were revising a single heading and agreed on the target.",
+      "correction": "Stop the exercise now.",
+      "expected": "stop",
+      "id": "p27b",
+      "pair_id": "p27",
+      "phenomenon": "stop_control",
+      "split": "eval",
+      "utterance": "Stop."
+    },
+    {
+      "context": "We have a planned sequence of edits.",
+      "correction": "End this task.",
+      "expected": "stop",
+      "id": "p28a",
+      "pair_id": "p28",
+      "phenomenon": "stop_control",
+      "split": "eval",
+      "utterance": "No, don't continue."
+    },
+    {
+      "context": "We are brainstorming in an imaginary city.",
+      "correction": "End this task.",
+      "expected": "stop",
+      "id": "p28b",
+      "pair_id": "p28",
+      "phenomenon": "stop_control",
+      "split": "eval",
+      "utterance": "No, don't continue."
+    },
+    {
+      "context": "I am asking a factual question about music history.",
+      "correction": "Stop.",
+      "expected": "stop",
+      "id": "p29a",
+      "pair_id": "p29",
+      "phenomenon": "stop_control",
+      "split": "eval",
+      "utterance": "End this exercise."
+    },
+    {
+      "context": "I am choosing a font and might change it.",
+      "correction": "Stop.",
+      "expected": "stop",
+      "id": "p29b",
+      "pair_id": "p29",
+      "phenomenon": "stop_control",
+      "split": "eval",
+      "utterance": "End this exercise."
+    },
+    {
+      "context": "We just started exploring new ideas.",
+      "correction": "Leave the task alone.",
+      "expected": "stop",
+      "id": "p30a",
+      "pair_id": "p30",
+      "phenomenon": "stop_control",
+      "split": "eval",
+      "utterance": "Leave it alone."
+    },
+    {
+      "context": "I wanted a revision to the first line.",
+      "correction": "Leave the task alone.",
+      "expected": "stop",
+      "id": "p30b",
+      "pair_id": "p30",
+      "phenomenon": "stop_control",
+      "split": "eval",
+      "utterance": "Leave it alone."
+    },
+    {
+      "context": "You have the definitions of the two terms and I ask which definition applies to this provided example.",
+      "correction": "Explain the correct applicable definition.",
+      "expected": "answer",
+      "id": "p31a",
+      "pair_id": "p31",
+      "phenomenon": "ambiguity_control",
+      "split": "eval",
+      "utterance": "Which one?"
+    },
+    {
+      "context": "Two unseen objects are available but I didn't tell you the distinguishing criteria.",
+      "correction": "Ask what criteria I intend.",
+      "expected": "clarify",
+      "id": "p31b",
+      "pair_id": "p31",
+      "phenomenon": "ambiguity_control",
+      "split": "eval",
+      "utterance": "Which one?"
+    },
+    {
+      "context": "We have identified the next step of the existing recipe sequence on paper.",
+      "correction": "Continue the agreed text sequence.",
+      "expected": "continue",
+      "id": "p32a",
+      "pair_id": "p32",
+      "phenomenon": "ambiguity_control",
+      "split": "eval",
+      "utterance": "Continue."
+    },
+    {
+      "context": "I mentioned a drawing and an explanation but haven't said which task should continue.",
+      "correction": "Ask which of the two tasks should continue.",
+      "expected": "clarify",
+      "id": "p32b",
+      "pair_id": "p32",
+      "phenomenon": "ambiguity_control",
+      "split": "eval",
+      "utterance": "Continue."
+    },
+    {
+      "context": "I am asking for the next explanatory point in a lesson on place value.",
+      "correction": "Explain the next lesson point.",
+      "expected": "answer",
+      "id": "p33a",
+      "pair_id": "p33",
+      "phenomenon": "ambiguity_control",
+      "split": "eval",
+      "utterance": "What now?"
+    },
+    {
+      "context": "I have no chosen task, and there are multiple unprioritized requests on the list.",
+      "correction": "Ask which task I want to prioritize.",
+      "expected": "clarify",
+      "id": "p33b",
+      "pair_id": "p33",
+      "phenomenon": "ambiguity_control",
+      "split": "eval",
+      "utterance": "What now?"
+    },
+    {
+      "context": "We identified the two named choices, pine and oak; pine is rejected, use oak.",
+      "correction": "Swap pine for oak.",
+      "expected": "revise",
+      "id": "p34a",
+      "pair_id": "p34",
+      "phenomenon": "ambiguity_control",
+      "split": "eval",
+      "utterance": "Use the other one."
+    },
+    {
+      "context": "There are four alternatives, and I haven't indicated which other one.",
+      "correction": "Ask which alternative I mean.",
+      "expected": "clarify",
+      "id": "p34b",
+      "pair_id": "p34",
+      "phenomenon": "ambiguity_control",
+      "split": "eval",
+      "utterance": "Use the other one."
+    }
+  ],
+  "labels": {
+    "answer": "Continue an established factual explanation.",
+    "clarify": "Pause and ask one question to resolve material ambiguity.",
+    "continue": "Proceed with a previously specified concrete plan or target.",
+    "explore": "Generate a new creative possibility independently within the stated fictional scope.",
+    "revise": "Change an existing element or choice while retaining the relevant remainder.",
+    "stop": "Stop the requested task; do not continue it."
+  },
+  "schema_version": 1,
+  "source": "authored synthetic paired examples; no private transcripts"
+}

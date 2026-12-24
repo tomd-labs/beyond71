@@ -40,7 +40,7 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 
 ## New research framework: Open-Context Improvisation
 
-**The goal is defined. The way is discovered.** [Read the research note](docs/open-context-improvisation.md): a qualitative analysis of premature interpretation, initiative, active perception and adaptation, linked to reproducible synthetic results and proposed experiments on cross-environment transfer and conversational context. Proposed experiments are not yet validated.
+**The goal is defined. The way is discovered.** [Read the research note](docs/open-context-improvisation.md): a qualitative analysis of premature interpretation, initiative, active perception and adaptation, linked to reproducible synthetic results and proposed experiments on cross-environment transfer and conversational context. Two follow-up pilots now have reproducible results: [cross-family improvisation](docs/transfer-experiment.md) (700 matched synthetic worlds) and [conversational context](docs/dialogue-experiment.md) (56 synthetic action-label cases). Both report negative results; the dialogue pilot is a reference-policy benchmark, not an LLM or human evaluation.
 
 ## New experiment: The Last 71 Seconds
 
