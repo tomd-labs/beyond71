@@ -2,6 +2,23 @@
 
 **Researching how a decision system can learn context-sensitive intuition from experience, imagine alternatives, and revise its decisions when the world changes.**
 
+> **What if intelligence could learn from what has not happened yet?**
+>
+> Beyond71 explores how imagined alternatives can become testable hypotheses, then examines which ones deserve our trust.
+
+[Live demo](https://tomd-labs.github.io/beyond71/demo/) · [Latest experiment](docs/cafe-experiment.md) · [Research roadmap](docs/roadmap.md) · [Join the discussion](https://github.com/tomd-labs/beyond71/discussions/4)
+
+## Start here
+
+| I want to… | Go here |
+| --- | --- |
+| Try the idea in my browser | [Interactive experience lab](https://tomd-labs.github.io/beyond71/demo/) |
+| See what actually worked (and what did not) | [Synthetic café experiment](docs/cafe-experiment.md) and [raw paired results](examples/cafe-benchmark.json) |
+| Reproduce the experiments | [Three-minute quickstart](#three-minute-quickstart) |
+| Help build the next experiment | [Experiment challenge](docs/experiment-challenge.md), [contributing guide](CONTRIBUTING.md), [uncertainty calibration issue](https://github.com/tomd-labs/beyond71/issues/3) |
+
+**Open research question:** When does artificial imagination improve a decision, and when does it introduce noise? Our latest synthetic benchmark suggests the answer depends on context and uncertainty. We invite reproducible experiments and counterexamples, not just positive results.
+
 A child can learn that fire may hurt when touched, yet also associate warmth with a different situation when cold. The same phenomenon has benefits and hazards depending on context. Beyond71 explores how an AI-like decision system could build a measurable, experience-based approximation of that contextual judgment, rather than classify every option as universally good or bad. This analogy is conceptual, not guidance about actual fire, distance, or survival.
 
 The name retains Project 71's origin: inspired by a reported 71-day survival experience in the Australian outback, and the broader idea of adaptation under uncertainty. The prototype does not simulate human survival or claim biological instinct, sentience, or general intelligence.
@@ -12,7 +29,7 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 
 [Download the standalone benchmark report](examples/benchmark.html) and open it locally in a browser. No network, API, or installation is required to view it.
 
-## What is implemented (v0.2)
+## What is implemented
 
 - A reproducible synthetic decision benchmark with fixed and experience-adaptive policies, drift, stationary control, and paired metrics.
 - A **contextual intuition** experiment that learns separate benefit and hazard estimates for symbolic actions, including uncertainty.
