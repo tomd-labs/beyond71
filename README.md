@@ -8,7 +8,7 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 
 [![Beyond71 benchmark — paired comparison of fixed and adaptive policies](examples/benchmark.svg)](examples/benchmark.html)
 
-**[Try the interactive browser demo](docs/demo/index.html)** — choose a context, imagine an action, execute synthetic feedback, and download a versioned experience log.
+**[Try the live interactive browser demo](https://tomerdabh-tech.github.io/beyond71/demo/)** — choose a context, imagine an action, execute synthetic feedback, and download a versioned experience log.
 
 [Download the standalone benchmark report](examples/benchmark.html) and open it locally in a browser. No network, API, or installation is required to view it.
 
