@@ -15,7 +15,7 @@ When proposing an algorithm change, describe the hypothesis, matched comparator,
 
 An imagined event is not confirmed experience. If testing a hypothesis, record what was actually executed, with context and provenance. Keep simulated and externally observed evidence separate. Avoid personal data and unsafe experiments.
 
-This early research repository has no permissive redistribution license at present; please do not assume rights beyond applicable law.
+The project code and documentation use the [MIT License](LICENSE). Respect the separate rights and licenses of third-party materials; this license does not authorize any use or disclosure of real personal data.
 
 
 ## Community design references

@@ -8,6 +8,8 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 
 [![Beyond71 benchmark — paired comparison of fixed and adaptive policies](examples/benchmark.svg)](examples/benchmark.html)
 
+**[Try the interactive browser demo](docs/demo/index.html)** — choose a context, imagine an action, execute synthetic feedback, and download a versioned experience log.
+
 [Download the standalone benchmark report](examples/benchmark.html) and open it locally in a browser. No network, API, or installation is required to view it.
 
 ## What is implemented (v0.2)
@@ -16,6 +18,7 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 - A **contextual intuition** experiment that learns separate benefit and hazard estimates for symbolic actions, including uncertainty.
 - A **versioned JSON experience substrate** that records situations, alternatives, imagined hypotheses, feedback, and provenance; replay excludes untested hypotheses from evidence.
 - A standalone visual benchmark report with three paired comparisons, per-seed differences, explicit limitations, and the contextual experiment.
+- A dependency-free browser demo with reproducible seeded interactions and JSON export. Open `docs/demo/index.html` directly or use a static server.
 - A growing regression test suite and contributor-oriented research roadmap.
 
 ## Research principle: improve on what already exists
@@ -56,6 +59,16 @@ python3 -m unittest discover -s tests -v
 ```
 
 Existing `project71` Python imports and CLI still work after the Beyond71 rebrand. Run a longer experiment with `--steps 200` or vary `--window` and `--exploration`. The CLI can save the full run configuration, episode metrics, and optionally a detailed decision trace as JSON. See `python3 -m project71 --help`.
+
+## Browser experience lab
+
+Open `docs/demo/index.html` from the cloned checkout in any modern browser, with no backend needed. Alternatively, serve the documentation directory locally:
+
+```bash
+python3 -m http.server 8000 --directory docs --bind 127.0.0.1
+```
+
+Then visit `http://127.0.0.1:8000/demo/`. The JavaScript simulation uses its own deterministic random stream; the embedded benchmark figures are the previously measured Python results, not the interactive session. No external network calls are made, and any exported JSON contains synthetic data only. Run its model tests with `node --test docs/demo/engine.test.js`.
 
 ## Three-minute quickstart
 
@@ -167,4 +180,4 @@ Beyond71 is an exploration of how to design measurable experiments on experience
 
 ## Contributing
 
-Ideas, reproducible bug reports, experimental results and pull requests are welcome. See the [research roadmap](docs/roadmap.md) and [contributor guide](CONTRIBUTING.md). Please use synthetic or appropriately authorized data, and explain the test evidence and limitations of changes. This is an early research project; no permissive redistribution license is granted at this stage.
+Ideas, reproducible bug reports, experimental results and pull requests are welcome. See the [research roadmap](docs/roadmap.md) and [contributor guide](CONTRIBUTING.md). Please use synthetic or appropriately authorized data, and explain the test evidence and limitations of changes. The project code and documentation are licensed under the [MIT License](LICENSE). This license does not grant rights to any third-party content or to real personal data.

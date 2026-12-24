@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Beyond71 interactive synthetic decision experiment: imagine, test, learn.">
+  <meta name="theme-color" content="#101c21">
+  <title>Beyond71 — Experience Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="engine.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#experiment">Skip to experiment</a>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Beyond71 home"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i></span>Beyond<span>71</span></a>
+    <nav aria-label="Page sections"><a href="#experiment">Experiment</a><a href="#benchmark">Evidence</a><a href="#method">Method</a></nav>
+    <a class="repo" href="https://github.com/tomerdabh-tech/beyond71">GitHub ↗</a>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> LIVE SYNTHETIC LAB <span class="divider"></span> V0.2 DEMO</div>
+      <div class="hero-grid">
+        <div>
+          <h1>Experience is<br>the <em>experiment.</em></h1>
+          <p class="subtitle">One option can help in one situation and harm in another. Give a small learning policy a situation, imagine an outcome, test it, and observe how its next choice changes.</p>
+          <a class="primary jump" href="#experiment">Begin experiment <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-diagram" aria-label="An experience loop from hypothesis through test and feedback to revised expectation">
+          <div class="orbit" aria-hidden="true"><div class="orbit-inner"></div><span class="node n1"></span><span class="node n2"></span><span class="node n3"></span><span class="node n4"></span><span class="center-symbol">71</span></div>
+          <div class="orbit-label l1">01 / Imagine</div><div class="orbit-label l2">02 / Test</div><div class="orbit-label l3">03 / Observe</div><div class="orbit-label l4">04 / Revise</div>
+          <p>CONTEXT → HYPOTHESIS → EVIDENCE</p>
+        </div>
+      </div>
+      <p class="disclaimer">A bounded, unitless simulation. No real-world fire, distance, or survival advice. Not sentience, biological instinct, or AGI.</p>
+    </section>
+
+    <section id="experiment" class="section">
+      <div class="section-head">
+        <div><div class="eyebrow">01 / INTERACTIVE EXPERIMENT</div><h2>Choose. Imagine. Test.</h2></div>
+        <form id="seed-form" class="seed-form"><label for="seed">Seed <input id="seed" type="number" min="0" max="4294967295" step="1" value="71" required></label><button type="submit" class="secondary">Reset</button></form>
+      </div>
+      <p class="muted">Select a symbolic context and action. Write a hypothesis first, then explicitly execute the simulation. Hypotheses never update memory on their own.</p>
+
+      <div class="lab-grid">
+        <div class="lab-main">
+          <fieldset class="context-picker"><legend><span>1</span> Current situation</legend>
+            <label class="context-option"><input type="radio" name="context" value="resource_needed" checked><span><strong>Resource needed</strong><small>Acquiring the fictional resource could help.</small></span></label>
+            <label class="context-option"><input type="radio" name="context" value="resource_sufficient"><span><strong>Resource sufficient</strong><small>Additional exposure may no longer be worth its cost.</small></span></label>
+          </fieldset>
+          <fieldset class="action-picker"><legend><span>2</span> Candidate actions <small>Learned estimates · 0–1 utility</small></legend>
+            <p class="context-note">Each option has its own evidence in each context. “Unknown” is not a negative result.</p>
+            <div id="actions" class="action-list"></div>
+          </fieldset>
+          <div class="controls">
+            <div><button id="imagine" type="button" class="secondary">Imagine selected action</button><button id="test" type="button" class="primary" disabled>Test hypothesis</button></div>
+            <button id="recommend" type="button" class="text-button">Select policy recommendation ↗</button>
+          </div>
+          <div id="feedback" class="feedback" aria-live="polite"><strong>No observations yet.</strong><p>First imagine an action. Then test it to receive synthetic benefit, hazard and utility.</p></div>
+          <div class="auto-panel"><div><strong>Want to see adaptation faster?</strong><small>The policy alternates both contexts, explores, and records executed outcomes.</small></div><button id="train" type="button" class="secondary">Run 12 interactions</button></div>
+        </div>
+
+        <aside class="memory" aria-labelledby="memory-title">
+          <div class="eyebrow">MEMORY / PROVENANCE</div><h3 id="memory-title">Experience log</h3>
+          <div class="count-grid">
+            <div><span id="recorded">0</span><small>Recorded</small></div>
+            <div><span id="imagined">0</span><small>Imagined</small></div>
+            <div><span id="untested">0</span><small>Untested</small></div>
+          </div>
+          <p class="muted">Only recorded synthetic outcomes enter the policy’s sliding memory. Untested hypotheses stay separate.</p>
+          <div id="context-memory" class="context-memory"></div>
+          <h4>Recent activity <small>last 8 events</small></h4>
+          <ol id="log" class="log"><li class="empty">Nothing recorded yet.</li></ol>
+          <button id="export" type="button" class="secondary full">Download experience JSON ↓</button>
+          <small class="muted">Schema v1.0.0 · generated synthetic events only</small>
+        </aside>
+      </div>
+      <div role="status" aria-live="polite" id="announce" class="status"></div>
+      <noscript><p class="feedback">JavaScript is needed for the interactive experiment. The published benchmark below remains readable without it.</p></noscript>
+    </section>
+
+    <section id="benchmark" class="section evidence">
+      <div class="section-head"><div><div class="eyebrow">02 / REPRODUCIBLE EVIDENCE</div><h2>Adaptation has trade-offs.</h2></div><span class="pill">100 matched seeds / scenario</span></div>
+      <p class="muted">These are previously measured Python benchmark results, not numbers from your interactive session. Both policies share the same synthetic seeds and objective. Each scenario resets both policies.</p>
+      <p class="legend"><span class="fixed-key"></span> Fixed policy <span class="adaptive-key"></span> Adaptive policy <span>Mean utility, common 0–1 scale</span></p>
+      <div class="benchmark-grid">
+        <article class="benchmark-card"><div class="card-kind">CHANGE / 71 STEPS</div><h3>Hidden regime shift</h3>
+          <p class="bench-win">95 / 100 <small>adaptive wins</small></p>
+          <div class="bar-row"><span>Fixed</span><div class="track"><div class="fixed bar" style="width:59.369%"></div></div><strong>0.59369</strong></div>
+          <div class="bar-row"><span>Adaptive</span><div class="track"><div class="adaptive bar" style="width:63.530%"></div></div><strong>0.63530</strong></div>
+          <p>The adaptive policy learns useful changes, but individual trials can still favor the baseline.</p>
+        </article>
+        <article class="benchmark-card control"><div class="card-kind">CONTROL / 71 STEPS</div><h3>Stationary world</h3>
+          <p class="bench-win">0 / 100 <small>adaptive wins</small></p>
+          <div class="bar-row"><span>Fixed</span><div class="track"><div class="fixed bar" style="width:78.606%"></div></div><strong>0.78606</strong></div>
+          <div class="bar-row"><span>Adaptive</span><div class="track"><div class="adaptive bar" style="width:69.051%"></div></div><strong>0.69051</strong></div>
+          <p>When the fixed rule is already optimal, the cost of exploration is visible.</p>
+        </article>
+        <article class="benchmark-card"><div class="card-kind">CHANGE / 200 STEPS</div><h3>Long-horizon shift</h3>
+          <p class="bench-win">100 / 100 <small>adaptive wins</small></p>
+          <div class="bar-row"><span>Fixed</span><div class="track"><div class="fixed bar" style="width:59.675%"></div></div><strong>0.59675</strong></div>
+          <div class="bar-row"><span>Adaptive</span><div class="track"><div class="adaptive bar" style="width:67.646%"></div></div><strong>0.67646</strong></div>
+          <p>More time can help a policy exploit feedback after its assumptions become obsolete.</p>
+        </article>
+      </div>
+      <p class="caption">Held-out seeds 71–170; the development sweep used separate seeds. These results are descriptive of one synthetic benchmark family, not evidence of general intelligence.</p>
+      <a class="text-button" href="https://github.com/tomerdabh-tech/beyond71/blob/main/examples/benchmark.json">Benchmark configuration and data ↗</a>
+      <a class="text-button" href="https://github.com/tomerdabh-tech/beyond71/blob/main/docs/experiment-challenge.md">Reproduce the experiment ↗</a>
+    </section>
+
+    <section id="method" class="section method">
+      <div class="eyebrow">03 / RESEARCH PRINCIPLE</div>
+      <h2>Better than what, and when?</h2>
+      <p class="muted">The objective is not to replace a working solution by default. Start with a baseline, retain the same constraints, and test measurable improvement. Keep negative results visible.</p>
+      <div class="method-grid">
+        <article><b>01</b><h3>Observe</h3><p>Record the existing solution and context. Keep the baseline intact.</p></article>
+        <article><b>02</b><h3>Imagine</h3><p>Propose alternatives and forecast benefit, hazard, utility, and uncertainty. A hypothesis is not a fact.</p></article>
+        <article><b>03</b><h3>Test</h3><p>Execute in a bounded environment. Record actual feedback with provenance.</p></article>
+        <article><b>04</b><h3>Revise</h3><p>Update from selected outcomes. Compare matched conditions and document limitations.</p></article>
+      </div>
+      <details><summary>How the browser policy works</summary><p>For each context and action, the policy keeps recent selected outcomes, estimates the mean synthetic utility and adds a heuristic uncertainty bonus. Untested actions receive priority. Utility is clipped to the unit interval from 0.5 + observed benefit − observed hazard. Unobserved benefit and hazard are unknown. Estimated utility starts at a neutral 0.5.</p><p>The demo uses 60 retained context observations, an exploration coefficient of 0.2, and a local seeded generator. Its random stream is reproducible in this browser implementation, but not identical to Python’s. The symbolic action names contain no physical measurements or decision advice.</p></details>
+      <details><summary>What distinguishes imagination from learning?</summary><p>An imagined event captures the available actions, current predictions, uncertainty and a proposed choice. Testing creates a distinct synthetic event with selected-action feedback and a link to the earlier hypothesis. A second test needs a new hypothesis. Exported data follows the versioned JSON experience schema; any external observation would need separate source verification.</p></details>
+      <div class="links"><a href="https://github.com/tomerdabh-tech/beyond71/blob/main/schemas/experience-v1.schema.json">Experience schema ↗</a><a href="https://github.com/tomerdabh-tech/beyond71/blob/main/docs/roadmap.md">Research roadmap ↗</a><a href="https://github.com/tomerdabh-tech/beyond71/blob/main/CONTRIBUTING.md">Contribute ↗</a></div>
+    </section>
+    <footer><strong>Beyond71</strong><span>Intelligence Through Experience.</span><small>Local only. No account, network requests, or personal data required.</small></footer>
+  </main>
+</body>
+</html>
