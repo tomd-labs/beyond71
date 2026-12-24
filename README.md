@@ -6,7 +6,7 @@
 >
 > Beyond71 explores how imagined alternatives can become testable hypotheses, then examines which ones deserve our trust.
 
-[Live demo](https://tomd-labs.github.io/beyond71/demo/) · [Latest experiment](docs/escape-experiment.md) · [Research roadmap](docs/roadmap.md) · [Join the discussion](https://github.com/tomd-labs/beyond71/discussions/4)
+[Live demo](https://tomd-labs.github.io/beyond71/demo/) · [Latest experiment](docs/escape-experiment.md) · [New research framework](docs/open-context-improvisation.md) · [Research roadmap](docs/roadmap.md) · [Join the discussion](https://github.com/tomd-labs/beyond71/discussions/4)
 
 ## Start here
 
@@ -37,6 +37,10 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 - A standalone visual benchmark report with three paired comparisons, per-seed differences, explicit limitations, and the contextual experiment.
 - A dependency-free browser demo with reproducible seeded interactions and JSON export. Open `docs/demo/index.html` directly or use a static server.
 - A growing regression test suite and contributor-oriented research roadmap.
+
+## New research framework: Open-Context Improvisation
+
+**The goal is defined. The way is discovered.** [Read the research note](docs/open-context-improvisation.md): a qualitative analysis of premature interpretation, initiative, active perception and adaptation, linked to reproducible synthetic results and proposed experiments on cross-environment transfer and conversational context. Proposed experiments are not yet validated.
 
 ## New experiment: The Last 71 Seconds
 
