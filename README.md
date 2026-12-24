@@ -18,6 +18,19 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 - A standalone visual benchmark report with three paired comparisons, per-seed differences, explicit limitations, and the contextual experiment.
 - A growing regression test suite and contributor-oriented research roadmap.
 
+## Research principle: improve on what already exists
+
+Beyond71 begins with a working baseline, not a blank slate. The objective is to use experience to discover *measurable improvement* while preserving the same constraints and evaluation objective.
+
+1. **Observe** the existing solution and its failure modes.
+2. **Generate alternatives** and record the context that makes them plausible.
+3. **Predict** the expected utility, benefit, hazard and uncertainty.
+4. **Test** a selected hypothesis against the same objective, data, and constraints as the baseline.
+5. **Compare and document** paired outcomes, costs, where the new approach fails, and where it improves.
+6. **Retain useful lessons** as source-separated experience; keep untested alternatives as hypotheses.
+
+The paired fixed-versus-adaptive benchmark is the first concrete expression of this workflow. An improvement claim is tied to its experimental conditions; it is not a universal claim. Later experiments may build on existing solutions only where source provenance and licenses permit; unrelated projects are references, not copied implementations.
+
 ## Research question
 
 Can a system that observes outcomes, considers alternatives, and revises its beliefs make better decisions when a previously successful strategy stops working?

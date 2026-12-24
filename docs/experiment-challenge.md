@@ -27,7 +27,7 @@ python3 -m project71.report --seed 2000 --trials 100 --window 24 --output report
 python3 -m project71.report --seed 2000 --trials 100 --window 12 --output reports/test-candidate.html
 ```
 
-Do not use the held-out set to choose new parameters and then describe it as an independent check. A negative result is a valid outcome.
+Observe the default result as the baseline, state your predicted change, and measure against matched constraints and seeds. Do not use the held-out set to choose new parameters and then describe it as an independent check. A negative result is a valid outcome.
 
 ## Step 3 — explain your findings
 
