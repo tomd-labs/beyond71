@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-71"
+version = "0.1.0"
+description = "An experimental simulator for experience-adaptive decision making"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+project71 = "project71.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["project71*"]
