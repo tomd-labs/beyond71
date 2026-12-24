@@ -21,6 +21,16 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 - A dependency-free browser demo with reproducible seeded interactions and JSON export. Open `docs/demo/index.html` directly or use a static server.
 - A growing regression test suite and contributor-oriented research roadmap.
 
+## New experiment: everyday decisions and artificial imagination
+
+[Explore the synthetic café inventory study](docs/cafe-experiment.md) for [issue #1](https://github.com/tomd-labs/beyond71/issues/1). It compares the existing adaptive policy, an expanded menu, and the exact same expanded menu plus imagined predictions. All three get the same held-out demand schedule and one recorded action per day. Across 100 paired drift trials, imagination improved mean utility by just +0.00262 against the equally sized expanded policy; the narrower baseline still performed better overall. Stationary and noisy controls reveal the cost and limits of extra choices.
+
+```bash
+python3 -m project71.cafe --trials 100 --days 71 --output reports/cafe.json
+```
+
+The fictional data and results are available in [examples/cafe-benchmark.json](examples/cafe-benchmark.json). Imagined feedback is never treated as actual experience.
+
 ## Research principle: improve on what already exists
 
 Beyond71 begins with a working baseline, not a blank slate. The objective is to use experience to discover *measurable improvement* while preserving the same constraints and evaluation objective.
@@ -150,11 +160,13 @@ project71/
   report.py          Standalone HTML and SVG benchmark reporting
   intuition.py       Context-dependent benefit/hazard simulation
   experience.py      Versioned experience records, validation, replay
+  cafe.py            Paired fictional demand and counterfactual exploration
 tests/
   test_core.py       Determinism, learning, memory, alternatives and bounds
   test_report.py     Paired differences, honest control, report entry point
   test_intuition.py  Context-sensitive learned estimates
   test_experience.py Evidence provenance and hypothesis exclusion
+  test_cafe.py       Paired action budget, counterfactual ablation and replay
 schemas/
   experience-v1.schema.json  Machine-readable event format
 examples/
@@ -162,6 +174,7 @@ examples/
   benchmark.svg     README-ready visual overview
   benchmark.html    Downloadable standalone report
   experience-v1.json Generated symbolic experience log
+  cafe-benchmark.json Three-scenario synthetic café summary
 ```
 
 ## Boundaries and next milestones
