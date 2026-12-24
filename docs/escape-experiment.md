@@ -50,6 +50,13 @@ Mean penalized time assigns a failed episode all 71 ticks regardless of when it 
 
 Against feedback-only, immediate imagination solved 47 worlds uniquely and lost 1 in stationary, won 45 and lost 2 in drift, and won 15 and lost 22 in noisy. These expose a positive inductive bias when the clue is informative and a cost when it is not. The extra horizon policy solved 2 worlds uniquely and lost 2 in stationary, won 2 and lost 5 in drift, and won 5 and lost 5 in noisy. It did not improve aggregate solved fraction in any scenario and slightly worsened mean penalized time throughout. Reasoning about known future access is not enough if estimated future effects are wrong, and this simple two-move ratio can prioritize a poor first move. These are hypotheses about the failure mechanism, not measured causal attribution.
 
+
+## Research direction: adaptation before crisis
+
+The motivating question is not how to create a crisis, but how to develop the capacity for improvisation before one occurs. A system should be able to observe its environment, imagine possibilities the designer did not enumerate as a solution path, test a choice, and update its beliefs from what actually happens. Disappearing opportunities make acting and learning over time measurable; they do not establish a reason to remove real-world safety constraints.
+
+A stronger next benchmark will hold out entire families of object-role combinations and transition rules, rather than only additional random seeds from the same distribution. It will compare matched policies using the same observation and action-composition primitives, assess whether novel sequences transfer to unfamiliar worlds, and measure anticipation before opportunities close. This is a proposed experiment, not a result of the present study.
+
 ## What this does not establish
 
 No claim of human instinct, AGI, unrestricted invention or actual escape ability. The agent invents bounded compositions of representational primitives, not new physics; the clue is an explicitly engineered inductive bias. A weak fixed policy is a useful baseline but not a strongest possible competitor. Worlds are re-created from known distributions, and the algorithm does not learn across episodes. Time effects are deterministic, phase is visible and future access is known; real-world uncertainty is not represented. Evaluation uses only one held-out seed family per condition and no external data. Future contributors can introduce larger compositions, calibrated reliability estimates, memory transfer, stronger baselines, unknown access dynamics and independent test distributions. Report negative results too.
