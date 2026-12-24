@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Beyond71 experience substrate v1",
+  "description": "A machine-readable separation between hypothetical decisions and recorded feedback.",
+  "type": "object",
+  "required": ["schema_version", "events"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "events": {"type": "array", "items": {"$ref": "#/$defs/event"}}
+  },
+  "$defs": {
+    "unitOrNull": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "outcome": {
+      "type": "object",
+      "required": ["benefit", "hazard", "utility"],
+      "properties": {
+        "benefit": {"$ref": "#/$defs/unitOrNull"},
+        "hazard": {"$ref": "#/$defs/unitOrNull"},
+        "utility": {"$ref": "#/$defs/unitOrNull"}
+      }
+    },
+    "feedback": {
+      "type": "object",
+      "required": ["benefit", "hazard", "utility"],
+      "properties": {
+        "benefit": {"type": "number", "minimum": 0, "maximum": 1},
+        "hazard": {"type": "number", "minimum": 0, "maximum": 1},
+        "utility": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "event": {
+      "type": "object",
+      "required": ["event_id", "kind", "situation", "alternatives", "action",
+                   "observed_feedback", "provenance", "parent_hypothesis_id"],
+      "properties": {
+        "event_id": {"type": "string", "minLength": 1},
+        "kind": {"enum": ["imagined", "simulated", "observed"]},
+        "situation": {
+          "type": "object",
+          "required": ["context", "attributes"],
+          "properties": {"context": {"type": "string", "minLength": 1}, "attributes": {"type": "object"}}
+        },
+        "alternatives": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["action", "expected_outcome", "uncertainty", "observations"],
+            "properties": {
+              "action": {"type": "string", "minLength": 1},
+              "expected_outcome": {"$ref": "#/$defs/outcome"},
+              "uncertainty": {"type": ["number", "null"], "minimum": 0},
+              "observations": {"type": "integer", "minimum": 0}
+            }
+          }
+        },
+        "action": {"type": "string", "minLength": 1},
+        "observed_feedback": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/feedback"}]},
+        "provenance": {
+          "type": "object",
+          "required": ["source", "reference", "verification"],
+          "properties": {
+            "source": {"enum": ["agent_hypothesis", "executed_simulation", "external_observation"]},
+            "reference": {"type": "string", "minLength": 1},
+            "verification": {"enum": ["hypothesis", "recorded"]}
+          }
+        },
+        "parent_hypothesis_id": {"type": ["string", "null"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"kind": {"const": "imagined"}}},
+         "then": {"properties": {"observed_feedback": {"type": "null"},
+          "provenance": {"properties": {"source": {"const": "agent_hypothesis"}, "verification": {"const": "hypothesis"}}},
+          "parent_hypothesis_id": {"type": "null"}}}},
+        {"if": {"properties": {"kind": {"const": "simulated"}}},
+         "then": {"properties": {"observed_feedback": {"$ref": "#/$defs/feedback"},
+          "provenance": {"properties": {"source": {"const": "executed_simulation"}, "verification": {"const": "recorded"}}}}}},
+        {"if": {"properties": {"kind": {"const": "observed"}}},
+         "then": {"properties": {"observed_feedback": {"$ref": "#/$defs/feedback"},
+          "provenance": {"properties": {"source": {"const": "external_observation"}, "verification": {"const": "recorded"}}}}}}
+      ]
+    }
+  }
+}

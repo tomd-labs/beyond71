@@ -1,8 +1,22 @@
-# Project 71 — Experience, uncertainty, adaptation
+# Beyond71 — Intelligence Through Experience
 
-**A research prototype exploring how a decision system can learn to adapt from the consequences of its own choices, instead of reducing every situation to a yes/no classification.**
+**Researching how a decision system can learn context-sensitive intuition from experience, imagine alternatives, and revise its decisions when the world changes.**
 
-Named for a reported 71-day survival experience in the Australian outback, Project 71 takes the idea of adaptation under uncertainty as inspiration. It does not simulate human survival, provide survival advice, or claim human intelligence.
+A child can learn that fire may hurt when touched, yet also associate warmth with a different situation when cold. The same phenomenon has benefits and hazards depending on context. Beyond71 explores how an AI-like decision system could build a measurable, experience-based approximation of that contextual judgment, rather than classify every option as universally good or bad. This analogy is conceptual, not guidance about actual fire, distance, or survival.
+
+The name retains Project 71's origin: inspired by a reported 71-day survival experience in the Australian outback, and the broader idea of adaptation under uncertainty. The prototype does not simulate human survival or claim biological instinct, sentience, or general intelligence.
+
+[![Beyond71 benchmark — paired comparison of fixed and adaptive policies](examples/benchmark.svg)](examples/benchmark.html)
+
+[Download the standalone benchmark report](examples/benchmark.html) and open it locally in a browser. No network, API, or installation is required to view it.
+
+## What is implemented (v0.2)
+
+- A reproducible synthetic decision benchmark with fixed and experience-adaptive policies, drift, stationary control, and paired metrics.
+- A **contextual intuition** experiment that learns separate benefit and hazard estimates for symbolic actions, including uncertainty.
+- A **versioned JSON experience substrate** that records situations, alternatives, imagined hypotheses, feedback, and provenance; replay excludes untested hypotheses from evidence.
+- A standalone visual benchmark report with three paired comparisons, per-seed differences, explicit limitations, and the contextual experiment.
+- A growing regression test suite and contributor-oriented research roadmap.
 
 ## Research question
 
@@ -10,7 +24,7 @@ Can a system that observes outcomes, considers alternatives, and revises its bel
 
 A conventional fixed policy maps each input context to a predetermined action. An adaptive policy keeps observations of previous outcomes, estimates the utility and uncertainty associated with each available action, and balances what has worked with exploring alternatives. Its knowledge changes as experience accumulates.
 
-This first milestone is deliberately small: a transparent contextual multi-armed bandit experiment, not a large language model, autonomous real-world agent, or new general-intelligence architecture.
+The current milestones deliberately remain small: transparent contextual bandit and symbolic benefit/hazard experiments, not a large language model, autonomous real-world agent, or new general-intelligence architecture.
 
 ## Run it
 
@@ -22,10 +36,22 @@ From the repository root:
 python3 -m project71 --trials 100 --steps 71
 python3 -m project71 --seed 71 --trials 1 --steps 71 --trace --output reports/trace.json
 python3 -m project71 --trials 100 --steps 71 --stationary
+python3 -m project71.report --output reports/benchmark.html --svg reports/benchmark.svg
+python3 -m project71.intuition --experience-log reports/experience.json --output reports/intuition.json
+python3 -m project71.experience examples/experience-v1.json
 python3 -m unittest discover -s tests -v
 ```
 
-Run a longer experiment with `--steps 200` or vary `--window` and `--exploration`. The CLI can save the full run configuration, episode metrics, and optionally a detailed decision trace as JSON. See `python3 -m project71 --help`.
+Existing `project71` Python imports and CLI still work after the Beyond71 rebrand. Run a longer experiment with `--steps 200` or vary `--window` and `--exploration`. The CLI can save the full run configuration, episode metrics, and optionally a detailed decision trace as JSON. See `python3 -m project71 --help`.
+
+## Three-minute quickstart
+
+1. Clone the repository or download its archive and open a terminal in that directory.
+2. Run a small benchmark: `python3 -m project71 --trials 10 --steps 71`.
+3. Generate a visual report: `python3 -m project71.report --trials 10 --output reports/quickstart.html`, then open the resulting HTML file.
+4. Try `python3 -m project71.intuition` to see how the same abstract option acquires different utility estimates in different contexts.
+
+For a guided next step, try the [reproducible experiment challenge](docs/experiment-challenge.md). You do not need a paid model, an account beyond GitHub, or a dataset.
 
 ## How it works
 
@@ -68,6 +94,26 @@ Definitions:
 - **Win fraction:** fraction of paired trials where adaptive mean utility is strictly higher.
 - **Distinct actions:** count of different options selected; diversity is descriptive, not inherently desirable.
 
+## Contextual intuition: beyond a binary label
+
+The symbolic example uses two contexts (resource needed / resource sufficient) and three abstract exposure choices. There are no physical units or actual distances. The simulator generates unitless benefit and hazard observations only for the choice taken. The agent stores these two components separately, estimates normalized utility and uncertainty, and compares the alternatives in each context.
+
+```text
+utility = clip(0.5 + observed_benefit - observed_hazard, 0, 1)
+```
+
+With the default seed 71 and 160 synthetic interactions, the agent selects moderate symbolic exposure when the resource is needed, and no exposure when it is sufficient. The estimated utility for the same moderate option is **0.84601 versus 0.38466** across the two contexts; the report includes remaining uncertainty and evidence counts. The tests repeat this across five independent seeds. These are measurements from a deliberately constructed environment, not an assertion of learned real-world fire expertise.
+
+## JSON as an experience substrate
+
+Learning does not have to start from a visual image. A situation can be described symbolically, textually, or hypothetically. Beyond71 uses a versioned JSON record to represent what the policy considers, predicts, and has actually recorded.
+
+- [Experience schema v1](schemas/experience-v1.schema.json): formal JSON Schema with event kind, situation/context, candidate actions, expected benefit/hazard/utility, uncertainty, observed feedback, and provenance.
+- [Synthetic example](examples/experience-v1.json): generated by executing four steps of the contextual experiment; four imagined planning records and four recorded simulation events.
+- `python3 -m project71.experience examples/experience-v1.json` validates the document and summarizes evidence separately by source.
+
+An imagined or hypothetical record is a proposal with no observed feedback. A subsequent executed simulation can link the hypothesis and record its outcome in that simulated context. The replay method excludes imagined records from evidence counts, rejects a hypothesis with feedback, and never combines simulated with external observations. The word “recorded” establishes the record's status, not independent proof of external factual truth. Real observation verification and secure ingestion are future work.
+
 ## Architecture
 
 ```text
@@ -75,25 +121,37 @@ project71/
   __init__.py        Package/version
   __main__.py        Command-line experiment and JSON export
   core.py            Synthetic environment, fixed and adaptive agents, metrics
+  report.py          Standalone HTML and SVG benchmark reporting
+  intuition.py       Context-dependent benefit/hazard simulation
+  experience.py      Versioned experience records, validation, replay
 tests/
   test_core.py       Determinism, learning, memory, alternatives and bounds
+  test_report.py     Paired differences, honest control, report entry point
+  test_intuition.py  Context-sensitive learned estimates
+  test_experience.py Evidence provenance and hypothesis exclusion
+schemas/
+  experience-v1.schema.json  Machine-readable event format
 examples/
   benchmark.json    Versioned summary of deterministic experiment runs
+  benchmark.svg     README-ready visual overview
+  benchmark.html    Downloadable standalone report
+  experience-v1.json Generated symbolic experience log
 ```
 
 ## Boundaries and next milestones
 
-This prototype is deterministic conditional on a chosen seed and its pseudorandom stream. It uses hand-specified artificial contexts/actions and a simple learning algorithm. It cannot generate truly novel actions, reason about a real situation, autonomously build knowledge of the world, or demonstrate consciousness. It intentionally avoids external tools and personal information.
+This prototype is deterministic conditional on a chosen seed and its pseudorandom stream. It uses hand-specified artificial contexts/actions and a simple learning algorithm. It cannot yet generate truly novel actions, reason about a real situation, autonomously build knowledge of the world, establish external facts, or demonstrate consciousness. It intentionally avoids external tools and personal information.
 
 Next research milestones:
 
 - Compare fixed, random, recency-weighted, and change-point-aware policies across multiple simulated reward maps.
 - Move from fixed options to constrained generation of candidate actions, with explicit uncertainty and hypothesis records.
 - Introduce independent validation of claimed improvement, including unseen task families and uncertainty calibration.
-- Add an experiment dashboard showing policy changes, alternatives, and feedback over time.
+- Add longitudinal dashboard traces for policy changes, hypotheses, feedback, and uncertainty beyond the current paired-report milestone.
+- Extend the JSON substrate with independently verified outcomes and a way to propose novel, testable hypotheses.
 
-Project 71 is an exploration of how to design measurable experiments on experience-driven adaptation. Evaluation criteria and limitations are part of the project, not afterthoughts.
+Beyond71 is an exploration of how to design measurable experiments on experience-driven adaptation. Evaluation criteria and limitations are part of the project, not afterthoughts.
 
 ## Contributing
 
-Ideas, reproducible bug reports, experimental results and pull requests are welcome. Please use synthetic or appropriately authorized data, and explain the test evidence and limitations of changes. This is an early research project; no permissive redistribution license is granted at this stage.
+Ideas, reproducible bug reports, experimental results and pull requests are welcome. See the [research roadmap](docs/roadmap.md) and [contributor guide](CONTRIBUTING.md). Please use synthetic or appropriately authorized data, and explain the test evidence and limitations of changes. This is an early research project; no permissive redistribution license is granted at this stage.

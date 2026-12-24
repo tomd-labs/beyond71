@@ -104,8 +104,8 @@ class AdaptiveAgent:
             estimate = mean(outcomes) if n else .5
             uncertainty = .5 if not n else sqrt(log(n_total + 2) / n)
             score = estimate + self.exploration * uncertainty
-            # Unobserved options receive priority; rotating order avoids a
-            # permanent action bias when evidence is absent.
+            # Unobserved options receive priority. Equal scores are
+            # resolved deterministically by the declared option order.
             alternatives.append({"action": a, "observations": n,
                                  "estimated_utility": round(estimate, 5),
                                  "uncertainty": round(uncertainty, 5),

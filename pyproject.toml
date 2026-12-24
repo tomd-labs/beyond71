@@ -4,14 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "project-71"
-version = "0.1.0"
-description = "An experimental simulator for experience-adaptive decision making"
+version = "0.2.0"
+description = "Beyond71 — Intelligence Through Experience: a decision-policy research simulator"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
 
 [project.scripts]
 project71 = "project71.__main__:main"
+beyond71-report = "project71.report:main"
 
 [tool.setuptools.packages.find]
 include = ["project71*"]

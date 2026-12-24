@@ -1,0 +1,405 @@
+{
+  "schema_version": "1.0.0",
+  "events": [
+    {
+      "event_id": "hypothesis-1",
+      "kind": "imagined",
+      "situation": {
+        "context": "resource_needed",
+        "attributes": {}
+      },
+      "alternatives": [
+        {
+          "action": "high_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "moderate_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "no_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        }
+      ],
+      "action": "high_exposure",
+      "observed_feedback": null,
+      "provenance": {
+        "source": "agent_hypothesis",
+        "reference": "symbolic-intuition:seed=71:step=1",
+        "verification": "hypothesis"
+      },
+      "parent_hypothesis_id": null
+    },
+    {
+      "event_id": "simulation-1",
+      "kind": "simulated",
+      "situation": {
+        "context": "resource_needed",
+        "attributes": {}
+      },
+      "alternatives": [
+        {
+          "action": "high_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "moderate_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "no_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        }
+      ],
+      "action": "high_exposure",
+      "observed_feedback": {
+        "benefit": 0.24119,
+        "hazard": 0.556,
+        "utility": 0.18519
+      },
+      "provenance": {
+        "source": "executed_simulation",
+        "reference": "symbolic-intuition:seed=71:step=1",
+        "verification": "recorded"
+      },
+      "parent_hypothesis_id": "hypothesis-1"
+    },
+    {
+      "event_id": "hypothesis-2",
+      "kind": "imagined",
+      "situation": {
+        "context": "resource_sufficient",
+        "attributes": {}
+      },
+      "alternatives": [
+        {
+          "action": "high_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "moderate_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "no_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        }
+      ],
+      "action": "high_exposure",
+      "observed_feedback": null,
+      "provenance": {
+        "source": "agent_hypothesis",
+        "reference": "symbolic-intuition:seed=71:step=2",
+        "verification": "hypothesis"
+      },
+      "parent_hypothesis_id": null
+    },
+    {
+      "event_id": "simulation-2",
+      "kind": "simulated",
+      "situation": {
+        "context": "resource_sufficient",
+        "attributes": {}
+      },
+      "alternatives": [
+        {
+          "action": "high_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "moderate_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "no_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        }
+      ],
+      "action": "high_exposure",
+      "observed_feedback": {
+        "benefit": 0.02542,
+        "hazard": 0.57414,
+        "utility": 0.0
+      },
+      "provenance": {
+        "source": "executed_simulation",
+        "reference": "symbolic-intuition:seed=71:step=2",
+        "verification": "recorded"
+      },
+      "parent_hypothesis_id": "hypothesis-2"
+    },
+    {
+      "event_id": "hypothesis-3",
+      "kind": "imagined",
+      "situation": {
+        "context": "resource_needed",
+        "attributes": {}
+      },
+      "alternatives": [
+        {
+          "action": "high_exposure",
+          "expected_outcome": {
+            "benefit": 0.24119,
+            "hazard": 0.556,
+            "utility": 0.18519
+          },
+          "uncertainty": 1.04815,
+          "observations": 1
+        },
+        {
+          "action": "moderate_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "no_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        }
+      ],
+      "action": "moderate_exposure",
+      "observed_feedback": null,
+      "provenance": {
+        "source": "agent_hypothesis",
+        "reference": "symbolic-intuition:seed=71:step=3",
+        "verification": "hypothesis"
+      },
+      "parent_hypothesis_id": null
+    },
+    {
+      "event_id": "simulation-3",
+      "kind": "simulated",
+      "situation": {
+        "context": "resource_needed",
+        "attributes": {}
+      },
+      "alternatives": [
+        {
+          "action": "high_exposure",
+          "expected_outcome": {
+            "benefit": 0.24119,
+            "hazard": 0.556,
+            "utility": 0.18519
+          },
+          "uncertainty": 1.04815,
+          "observations": 1
+        },
+        {
+          "action": "moderate_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "no_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        }
+      ],
+      "action": "moderate_exposure",
+      "observed_feedback": {
+        "benefit": 0.44611,
+        "hazard": 0.10495,
+        "utility": 0.84116
+      },
+      "provenance": {
+        "source": "executed_simulation",
+        "reference": "symbolic-intuition:seed=71:step=3",
+        "verification": "recorded"
+      },
+      "parent_hypothesis_id": "hypothesis-3"
+    },
+    {
+      "event_id": "hypothesis-4",
+      "kind": "imagined",
+      "situation": {
+        "context": "resource_sufficient",
+        "attributes": {}
+      },
+      "alternatives": [
+        {
+          "action": "high_exposure",
+          "expected_outcome": {
+            "benefit": 0.02542,
+            "hazard": 0.57414,
+            "utility": 0.0
+          },
+          "uncertainty": 1.04815,
+          "observations": 1
+        },
+        {
+          "action": "moderate_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "no_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        }
+      ],
+      "action": "moderate_exposure",
+      "observed_feedback": null,
+      "provenance": {
+        "source": "agent_hypothesis",
+        "reference": "symbolic-intuition:seed=71:step=4",
+        "verification": "hypothesis"
+      },
+      "parent_hypothesis_id": null
+    },
+    {
+      "event_id": "simulation-4",
+      "kind": "simulated",
+      "situation": {
+        "context": "resource_sufficient",
+        "attributes": {}
+      },
+      "alternatives": [
+        {
+          "action": "high_exposure",
+          "expected_outcome": {
+            "benefit": 0.02542,
+            "hazard": 0.57414,
+            "utility": 0.0
+          },
+          "uncertainty": 1.04815,
+          "observations": 1
+        },
+        {
+          "action": "moderate_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        },
+        {
+          "action": "no_exposure",
+          "expected_outcome": {
+            "benefit": null,
+            "hazard": null,
+            "utility": 0.5
+          },
+          "uncertainty": 0.5,
+          "observations": 0
+        }
+      ],
+      "action": "moderate_exposure",
+      "observed_feedback": {
+        "benefit": 0.03817,
+        "hazard": 0.14497,
+        "utility": 0.39319
+      },
+      "provenance": {
+        "source": "executed_simulation",
+        "reference": "symbolic-intuition:seed=71:step=4",
+        "verification": "recorded"
+      },
+      "parent_hypothesis_id": "hypothesis-4"
+    }
+  ]
+}
