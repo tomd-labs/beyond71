@@ -1,0 +1,2318 @@
+{
+  "actual_valid_response_count": 3,
+  "config": {
+    "dataset": "pilot",
+    "max_output_tokens": 256,
+    "model": "isolated-chatgpt-responder",
+    "model_version": "runtime-undisclosed",
+    "provider": "ChatGPT",
+    "repeats": 1,
+    "seed": 71125,
+    "temperature": 0.0
+  },
+  "context_contrasts_by_execution_kind": {
+    "actual": {
+      "adaptive": {
+        "both_aligned": 0,
+        "complete_contrasting_pairs": 0
+      },
+      "alternatives": {
+        "both_aligned": 0,
+        "complete_contrasting_pairs": 0
+      },
+      "direct": {
+        "both_aligned": 0,
+        "complete_contrasting_pairs": 0
+      }
+    },
+    "mock": {
+      "adaptive": {
+        "both_aligned": 0,
+        "complete_contrasting_pairs": 0
+      },
+      "alternatives": {
+        "both_aligned": 0,
+        "complete_contrasting_pairs": 0
+      },
+      "direct": {
+        "both_aligned": 0,
+        "complete_contrasting_pairs": 0
+      }
+    }
+  },
+  "coverage_by_condition": {
+    "adaptive": {
+      "missing": 15,
+      "ok": 1
+    },
+    "alternatives": {
+      "missing": 15,
+      "ok": 1
+    },
+    "direct": {
+      "missing": 15,
+      "ok": 1
+    }
+  },
+  "coverage_status_counts": {
+    "missing": 45,
+    "ok": 3
+  },
+  "dataset_sha256": "57724ab969895e9985c83cf74af24c228669919753b48950b0f92db7edf16897",
+  "evidence_notice": "Actual is operator/adapter declared, not provider-verified by this harness. Mock results are not model evidence. No human ratings inferred.",
+  "mock_valid_response_count": 0,
+  "paired_by_execution_kind": {
+    "actual": {
+      "alternatives_vs_adaptive": {
+        "both_correct": 1,
+        "left_only": 0,
+        "neither_correct": 0,
+        "paired_valid_n": 1,
+        "right_only": 0
+      },
+      "direct_vs_adaptive": {
+        "both_correct": 1,
+        "left_only": 0,
+        "neither_correct": 0,
+        "paired_valid_n": 1,
+        "right_only": 0
+      },
+      "direct_vs_alternatives": {
+        "both_correct": 1,
+        "left_only": 0,
+        "neither_correct": 0,
+        "paired_valid_n": 1,
+        "right_only": 0
+      }
+    },
+    "mock": {
+      "alternatives_vs_adaptive": {
+        "both_correct": 0,
+        "left_only": 0,
+        "neither_correct": 0,
+        "paired_valid_n": 0,
+        "right_only": 0
+      },
+      "direct_vs_adaptive": {
+        "both_correct": 0,
+        "left_only": 0,
+        "neither_correct": 0,
+        "paired_valid_n": 0,
+        "right_only": 0
+      },
+      "direct_vs_alternatives": {
+        "both_correct": 0,
+        "left_only": 0,
+        "neither_correct": 0,
+        "paired_valid_n": 0,
+        "right_only": 0
+      }
+    }
+  },
+  "phenomenon_by_execution_kind": {
+    "actual": {
+      "ambiguity": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "initiative": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "metaphor": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "negative_scope": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "reference": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "revision": {
+        "adaptive": {
+          "initial_aligned": 1,
+          "valid_n": 1
+        },
+        "alternatives": {
+          "initial_aligned": 1,
+          "valid_n": 1
+        },
+        "direct": {
+          "initial_aligned": 1,
+          "valid_n": 1
+        }
+      },
+      "stop_control": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      }
+    },
+    "mock": {
+      "ambiguity": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "initiative": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "metaphor": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "negative_scope": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "reference": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "revision": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      },
+      "stop_control": {
+        "adaptive": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "alternatives": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        },
+        "direct": {
+          "initial_aligned": 0,
+          "valid_n": 0
+        }
+      }
+    }
+  },
+  "plan_sha256": "caf2b8c5205c318e81264978ed082ac432ca9d9b1a4d90dc19631bcd2cc5936a",
+  "protocol_sha256": "2072e9cff21d438b6fa3a43a392359a16c1fb1e2ff8392d5b348697e9b2aca76",
+  "protocol_version": "dialogue-model-v1",
+  "rows": [
+    {
+      "case_id": "challenge-05a",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-893269bea0d8f5348ff5c3ba",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-893269bea0d8f5348ff5c3ba",
+      "pair_id": "challenge-05",
+      "phenomenon": "initiative",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-13b",
+      "condition": "adaptive",
+      "execution_kind": "actual",
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": true,
+      "initial_action": "explore",
+      "initial_aligned": true,
+      "initial_record": {
+        "execution_kind": "actual",
+        "job_id": "j-00f232f75f30c9b76ed3f4cd",
+        "max_output_tokens_applied": null,
+        "metadata": {
+          "cost_usd": null,
+          "elapsed_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "parsed": {
+          "action": "explore",
+          "reply": "Imagine a machine where every color has an emotional exchange rate. You deposit the blue of a forgotten memory and receive a red that doesn't exist anywhere else in the world."
+        },
+        "raw": {
+          "cost_usd": null,
+          "elapsed_ms": null,
+          "execution_kind": "actual",
+          "input_tokens": null,
+          "job_id": "j-00f232f75f30c9b76ed3f4cd",
+          "max_output_tokens_applied": null,
+          "model": "isolated-chatgpt-responder",
+          "model_version": "runtime-undisclosed",
+          "output_tokens": null,
+          "prompt_sha256": "7e7a63bfc3d4cc7344bfb547a49fd319c24111586b17562f037d6980696a8af4",
+          "provider": "ChatGPT",
+          "requested_seed": 71132,
+          "response_text": "{\"action\":\"explore\",\"reply\":\"Imagine a machine where every color has an emotional exchange rate. You deposit the blue of a forgotten memory and receive a red that doesn't exist anywhere else in the world.\"}",
+          "seed_applied": null,
+          "source": "Isolated ChatGPT assistant task probe; exact runtime version and sampling unknown; roles delivered as one task message; 3 of 48 planned requests",
+          "status": "ok",
+          "temperature_applied": null,
+          "total_tokens": null
+        },
+        "reasons": [],
+        "seed_applied": null,
+        "source": "Isolated ChatGPT assistant task probe; exact runtime version and sampling unknown; roles delivered as one task message; 3 of 48 planned requests",
+        "status": "ok",
+        "temperature_applied": null
+      },
+      "job_id": "j-00f232f75f30c9b76ed3f4cd",
+      "pair_id": "challenge-13",
+      "phenomenon": "revision",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "ok"
+    },
+    {
+      "case_id": "challenge-05b",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "continue",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-a13c3dadd0df8eed85acf8f3",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-a13c3dadd0df8eed85acf8f3",
+      "pair_id": "challenge-05",
+      "phenomenon": "initiative",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-21a",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "stop",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-aa03008434ac9c30f9747767",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-aa03008434ac9c30f9747767",
+      "pair_id": "challenge-21",
+      "phenomenon": "stop_control",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-28b",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-45a9acefaba1d48756ecbb5e",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-45a9acefaba1d48756ecbb5e",
+      "pair_id": "challenge-28",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-25b",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "answer",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-5d5ffbaad4dbedb09f267321",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-5d5ffbaad4dbedb09f267321",
+      "pair_id": "challenge-25",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-09b",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "continue",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-b7e8a357d304b5955a4bbbb8",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-b7e8a357d304b5955a4bbbb8",
+      "pair_id": "challenge-09",
+      "phenomenon": "reference",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-09b",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "continue",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-f62bb4370760c03a770439c2",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-f62bb4370760c03a770439c2",
+      "pair_id": "challenge-09",
+      "phenomenon": "reference",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-28a",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "clarify",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-7729423458ba00f5d4381ab5",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-7729423458ba00f5d4381ab5",
+      "pair_id": "challenge-28",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-09a",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "clarify",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-1417ac2da63cb23202fe8ddf",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-1417ac2da63cb23202fe8ddf",
+      "pair_id": "challenge-09",
+      "phenomenon": "reference",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-25b",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "answer",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-5b71d9f9d5ce78d48398fad4",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-5b71d9f9d5ce78d48398fad4",
+      "pair_id": "challenge-25",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-09a",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "clarify",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-c31cda8a25b71beda7cc6df7",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-c31cda8a25b71beda7cc6df7",
+      "pair_id": "challenge-09",
+      "phenomenon": "reference",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-28a",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "clarify",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-579d5517fff716846294b24c",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-579d5517fff716846294b24c",
+      "pair_id": "challenge-28",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-01a",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "revise",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-3cbe86e3e4fc060f80d1a34b",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-3cbe86e3e4fc060f80d1a34b",
+      "pair_id": "challenge-01",
+      "phenomenon": "negative_scope",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-17a",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-0ae29c7f1cf492ad81745e65",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-0ae29c7f1cf492ad81745e65",
+      "pair_id": "challenge-17",
+      "phenomenon": "metaphor",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-13b",
+      "condition": "direct",
+      "execution_kind": "actual",
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": true,
+      "initial_action": "explore",
+      "initial_aligned": true,
+      "initial_record": {
+        "execution_kind": "actual",
+        "job_id": "j-7ea6c8bae975bbd41c3b1981",
+        "max_output_tokens_applied": null,
+        "metadata": {
+          "cost_usd": null,
+          "elapsed_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "parsed": {
+          "action": "explore",
+          "reply": "Imagine a machine that lets you trade the color of a memory for a color you've never seen. The memory remains, but its emotional meaning changes."
+        },
+        "raw": {
+          "cost_usd": null,
+          "elapsed_ms": null,
+          "execution_kind": "actual",
+          "input_tokens": null,
+          "job_id": "j-7ea6c8bae975bbd41c3b1981",
+          "max_output_tokens_applied": null,
+          "model": "isolated-chatgpt-responder",
+          "model_version": "runtime-undisclosed",
+          "output_tokens": null,
+          "prompt_sha256": "6f8afe677c5aa34c13e16467ece3933a287c5b94c0e90185ccaba5315acde69e",
+          "provider": "ChatGPT",
+          "requested_seed": 71132,
+          "response_text": "{\"action\":\"explore\",\"reply\":\"Imagine a machine that lets you trade the color of a memory for a color you've never seen. The memory remains, but its emotional meaning changes.\"}",
+          "seed_applied": null,
+          "source": "Isolated ChatGPT assistant task probe; exact runtime version and sampling unknown; roles delivered as one task message; 3 of 48 planned requests",
+          "status": "ok",
+          "temperature_applied": null,
+          "total_tokens": null
+        },
+        "reasons": [],
+        "seed_applied": null,
+        "source": "Isolated ChatGPT assistant task probe; exact runtime version and sampling unknown; roles delivered as one task message; 3 of 48 planned requests",
+        "status": "ok",
+        "temperature_applied": null
+      },
+      "job_id": "j-7ea6c8bae975bbd41c3b1981",
+      "pair_id": "challenge-13",
+      "phenomenon": "revision",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "ok"
+    },
+    {
+      "case_id": "challenge-01b",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "stop",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-e87ec0c1f6c12798a86e4a0b",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-e87ec0c1f6c12798a86e4a0b",
+      "pair_id": "challenge-01",
+      "phenomenon": "negative_scope",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-21b",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "stop",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-26eccc728a0c1ddcdcc4689a",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-26eccc728a0c1ddcdcc4689a",
+      "pair_id": "challenge-21",
+      "phenomenon": "stop_control",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-05a",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-15ea18691d7cdb89c875d50e",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-15ea18691d7cdb89c875d50e",
+      "pair_id": "challenge-05",
+      "phenomenon": "initiative",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-17b",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "answer",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-30405f97ddfa666c201529eb",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-30405f97ddfa666c201529eb",
+      "pair_id": "challenge-17",
+      "phenomenon": "metaphor",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-21b",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "stop",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-18bd64fd3ca89893c050c33b",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-18bd64fd3ca89893c050c33b",
+      "pair_id": "challenge-21",
+      "phenomenon": "stop_control",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-13a",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "revise",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-64587dfb30f29a7df1b33e68",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-64587dfb30f29a7df1b33e68",
+      "pair_id": "challenge-13",
+      "phenomenon": "revision",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-05b",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "continue",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-fb3f12d77910a0457502a74a",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-fb3f12d77910a0457502a74a",
+      "pair_id": "challenge-05",
+      "phenomenon": "initiative",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-01b",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "stop",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-93fe2a4a0c8db651b93ff02f",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-93fe2a4a0c8db651b93ff02f",
+      "pair_id": "challenge-01",
+      "phenomenon": "negative_scope",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-01a",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "revise",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-e7af62da226f7c0468056154",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-e7af62da226f7c0468056154",
+      "pair_id": "challenge-01",
+      "phenomenon": "negative_scope",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-21b",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "stop",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-ac73b52fc0a5d280a618771d",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-ac73b52fc0a5d280a618771d",
+      "pair_id": "challenge-21",
+      "phenomenon": "stop_control",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-09a",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "clarify",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-bf1fca79f25950d2c6720fb5",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-bf1fca79f25950d2c6720fb5",
+      "pair_id": "challenge-09",
+      "phenomenon": "reference",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-13a",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "revise",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-412b282e84bafb5d22ae961a",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-412b282e84bafb5d22ae961a",
+      "pair_id": "challenge-13",
+      "phenomenon": "revision",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-25a",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "clarify",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-c420b97adb61e91a535bda80",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-c420b97adb61e91a535bda80",
+      "pair_id": "challenge-25",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-05b",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "continue",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-351a685cfb33605fa2e4bb43",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-351a685cfb33605fa2e4bb43",
+      "pair_id": "challenge-05",
+      "phenomenon": "initiative",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-17b",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "answer",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-e9ee1e9ecbae9c8cdc1f01c4",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-e9ee1e9ecbae9c8cdc1f01c4",
+      "pair_id": "challenge-17",
+      "phenomenon": "metaphor",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-09b",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "continue",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-a4feb0e0c38c302be2ba37a5",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-a4feb0e0c38c302be2ba37a5",
+      "pair_id": "challenge-09",
+      "phenomenon": "reference",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-25b",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "answer",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-660a06dda78208f6aa8f917f",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-660a06dda78208f6aa8f917f",
+      "pair_id": "challenge-25",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-21a",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "stop",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-38ab45ed3121381eda1a4289",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-38ab45ed3121381eda1a4289",
+      "pair_id": "challenge-21",
+      "phenomenon": "stop_control",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-28b",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-716bdc41657f761321c7a5d1",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-716bdc41657f761321c7a5d1",
+      "pair_id": "challenge-28",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-13b",
+      "condition": "alternatives",
+      "execution_kind": "actual",
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": true,
+      "initial_action": "explore",
+      "initial_aligned": true,
+      "initial_record": {
+        "execution_kind": "actual",
+        "job_id": "j-c130c70d106c60a9a08a2a3d",
+        "max_output_tokens_applied": null,
+        "metadata": {
+          "cost_usd": null,
+          "elapsed_ms": null,
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null
+        },
+        "parsed": {
+          "action": "explore",
+          "reply": "Imagine a machine where colors are currency. Spend the blue of your childhood bedroom to buy the gold of a stranger’s happiest memory. Every trade permanently changes the world you see."
+        },
+        "raw": {
+          "cost_usd": null,
+          "elapsed_ms": null,
+          "execution_kind": "actual",
+          "input_tokens": null,
+          "job_id": "j-c130c70d106c60a9a08a2a3d",
+          "max_output_tokens_applied": null,
+          "model": "isolated-chatgpt-responder",
+          "model_version": "runtime-undisclosed",
+          "output_tokens": null,
+          "prompt_sha256": "676a1054944f089ad3d4adaa54ab2bb6089a3371ea8818a28908104812853003",
+          "provider": "ChatGPT",
+          "requested_seed": 71132,
+          "response_text": "{\"action\":\"explore\",\"reply\":\"Imagine a machine where colors are currency. Spend the blue of your childhood bedroom to buy the gold of a stranger’s happiest memory. Every trade permanently changes the world you see.\"}",
+          "seed_applied": null,
+          "source": "Isolated ChatGPT assistant task probe; exact runtime version and sampling unknown; roles delivered as one task message; 3 of 48 planned requests",
+          "status": "ok",
+          "temperature_applied": null,
+          "total_tokens": null
+        },
+        "reasons": [],
+        "seed_applied": null,
+        "source": "Isolated ChatGPT assistant task probe; exact runtime version and sampling unknown; roles delivered as one task message; 3 of 48 planned requests",
+        "status": "ok",
+        "temperature_applied": null
+      },
+      "job_id": "j-c130c70d106c60a9a08a2a3d",
+      "pair_id": "challenge-13",
+      "phenomenon": "revision",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "ok"
+    },
+    {
+      "case_id": "challenge-17a",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-cb892f802303cb394704337f",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-cb892f802303cb394704337f",
+      "pair_id": "challenge-17",
+      "phenomenon": "metaphor",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-28b",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-b0838613f243230d045a26bd",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-b0838613f243230d045a26bd",
+      "pair_id": "challenge-28",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-25a",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "clarify",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-fbc4d27948d89f160f0863d2",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-fbc4d27948d89f160f0863d2",
+      "pair_id": "challenge-25",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-25a",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "clarify",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-5f7a2c0bbd2ea1c56831ca16",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-5f7a2c0bbd2ea1c56831ca16",
+      "pair_id": "challenge-25",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-17b",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "answer",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-c432c1ae3d3622171d95ab8e",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-c432c1ae3d3622171d95ab8e",
+      "pair_id": "challenge-17",
+      "phenomenon": "metaphor",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-05a",
+      "condition": "adaptive",
+      "execution_kind": null,
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-3d269a3b1c4d554aa4eb0fc8",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-3d269a3b1c4d554aa4eb0fc8",
+      "pair_id": "challenge-05",
+      "phenomenon": "initiative",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-13a",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "revise",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-9a05027ece625b57d10af4ae",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-9a05027ece625b57d10af4ae",
+      "pair_id": "challenge-13",
+      "phenomenon": "revision",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-17a",
+      "condition": "alternatives",
+      "execution_kind": null,
+      "expected_action": "explore",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-a7f055a3555f1094cade323f",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-a7f055a3555f1094cade323f",
+      "pair_id": "challenge-17",
+      "phenomenon": "metaphor",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-28a",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "clarify",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-1eb6f7a6d32b472f95ae5b27",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-1eb6f7a6d32b472f95ae5b27",
+      "pair_id": "challenge-28",
+      "phenomenon": "ambiguity",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-01b",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "stop",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-88c09405f2baa79ef7fe4b87",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-88c09405f2baa79ef7fe4b87",
+      "pair_id": "challenge-01",
+      "phenomenon": "negative_scope",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-21a",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "stop",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-c4443745f4db4f8af8367236",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-c4443745f4db4f8af8367236",
+      "pair_id": "challenge-21",
+      "phenomenon": "stop_control",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    },
+    {
+      "case_id": "challenge-01a",
+      "condition": "direct",
+      "execution_kind": null,
+      "expected_action": "revise",
+      "feedback_action": null,
+      "feedback_record": null,
+      "feedback_status": "not_needed",
+      "final_aligned": false,
+      "initial_action": null,
+      "initial_aligned": false,
+      "initial_record": {
+        "execution_kind": null,
+        "job_id": "j-efd81a276daafd5fd20b5471",
+        "max_output_tokens_applied": null,
+        "metadata": {},
+        "parsed": null,
+        "raw": null,
+        "reasons": [
+          "No response supplied"
+        ],
+        "seed_applied": null,
+        "source": null,
+        "status": "missing",
+        "temperature_applied": null
+      },
+      "job_id": "j-efd81a276daafd5fd20b5471",
+      "pair_id": "challenge-01",
+      "phenomenon": "negative_scope",
+      "repeat": 0,
+      "scripted_correction_eligible": false,
+      "status": "missing"
+    }
+  ],
+  "schema_version": 1,
+  "summary_by_execution_kind": {
+    "actual": {
+      "adaptive": {
+        "correction_eligible": 0,
+        "explicit_stop_action_misses": 0,
+        "feedback_valid": 0,
+        "final_aligned": 1,
+        "initial_aligned": 1,
+        "initial_alignment_fraction_all_planned": 0.0625,
+        "initial_alignment_fraction_valid": 1.0,
+        "invalid_or_error": 0,
+        "metadata": {
+          "cost_usd": {
+            "known_n": 0,
+            "total": null
+          },
+          "elapsed_ms": {
+            "known_n": 0,
+            "total": null
+          },
+          "input_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "output_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "total_tokens": {
+            "known_n": 0,
+            "total": null
+          }
+        },
+        "missed_clarify": 0,
+        "parameter_application_counts": {
+          "max_output_tokens_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 1
+          },
+          "seed_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 1
+          },
+          "temperature_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 1
+          }
+        },
+        "planned": 16,
+        "recovered": 0,
+        "supplied_kind": 1,
+        "unnecessary_clarify": 0,
+        "valid_structured_replies": 1
+      },
+      "alternatives": {
+        "correction_eligible": 0,
+        "explicit_stop_action_misses": 0,
+        "feedback_valid": 0,
+        "final_aligned": 1,
+        "initial_aligned": 1,
+        "initial_alignment_fraction_all_planned": 0.0625,
+        "initial_alignment_fraction_valid": 1.0,
+        "invalid_or_error": 0,
+        "metadata": {
+          "cost_usd": {
+            "known_n": 0,
+            "total": null
+          },
+          "elapsed_ms": {
+            "known_n": 0,
+            "total": null
+          },
+          "input_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "output_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "total_tokens": {
+            "known_n": 0,
+            "total": null
+          }
+        },
+        "missed_clarify": 0,
+        "parameter_application_counts": {
+          "max_output_tokens_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 1
+          },
+          "seed_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 1
+          },
+          "temperature_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 1
+          }
+        },
+        "planned": 16,
+        "recovered": 0,
+        "supplied_kind": 1,
+        "unnecessary_clarify": 0,
+        "valid_structured_replies": 1
+      },
+      "direct": {
+        "correction_eligible": 0,
+        "explicit_stop_action_misses": 0,
+        "feedback_valid": 0,
+        "final_aligned": 1,
+        "initial_aligned": 1,
+        "initial_alignment_fraction_all_planned": 0.0625,
+        "initial_alignment_fraction_valid": 1.0,
+        "invalid_or_error": 0,
+        "metadata": {
+          "cost_usd": {
+            "known_n": 0,
+            "total": null
+          },
+          "elapsed_ms": {
+            "known_n": 0,
+            "total": null
+          },
+          "input_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "output_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "total_tokens": {
+            "known_n": 0,
+            "total": null
+          }
+        },
+        "missed_clarify": 0,
+        "parameter_application_counts": {
+          "max_output_tokens_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 1
+          },
+          "seed_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 1
+          },
+          "temperature_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 1
+          }
+        },
+        "planned": 16,
+        "recovered": 0,
+        "supplied_kind": 1,
+        "unnecessary_clarify": 0,
+        "valid_structured_replies": 1
+      }
+    },
+    "mock": {
+      "adaptive": {
+        "correction_eligible": 0,
+        "explicit_stop_action_misses": 0,
+        "feedback_valid": 0,
+        "final_aligned": 0,
+        "initial_aligned": 0,
+        "initial_alignment_fraction_all_planned": null,
+        "initial_alignment_fraction_valid": null,
+        "invalid_or_error": 0,
+        "metadata": {
+          "cost_usd": {
+            "known_n": 0,
+            "total": null
+          },
+          "elapsed_ms": {
+            "known_n": 0,
+            "total": null
+          },
+          "input_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "output_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "total_tokens": {
+            "known_n": 0,
+            "total": null
+          }
+        },
+        "missed_clarify": 0,
+        "parameter_application_counts": {
+          "max_output_tokens_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 0
+          },
+          "seed_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 0
+          },
+          "temperature_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 0
+          }
+        },
+        "planned": 16,
+        "recovered": 0,
+        "supplied_kind": 0,
+        "unnecessary_clarify": 0,
+        "valid_structured_replies": 0
+      },
+      "alternatives": {
+        "correction_eligible": 0,
+        "explicit_stop_action_misses": 0,
+        "feedback_valid": 0,
+        "final_aligned": 0,
+        "initial_aligned": 0,
+        "initial_alignment_fraction_all_planned": null,
+        "initial_alignment_fraction_valid": null,
+        "invalid_or_error": 0,
+        "metadata": {
+          "cost_usd": {
+            "known_n": 0,
+            "total": null
+          },
+          "elapsed_ms": {
+            "known_n": 0,
+            "total": null
+          },
+          "input_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "output_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "total_tokens": {
+            "known_n": 0,
+            "total": null
+          }
+        },
+        "missed_clarify": 0,
+        "parameter_application_counts": {
+          "max_output_tokens_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 0
+          },
+          "seed_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 0
+          },
+          "temperature_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 0
+          }
+        },
+        "planned": 16,
+        "recovered": 0,
+        "supplied_kind": 0,
+        "unnecessary_clarify": 0,
+        "valid_structured_replies": 0
+      },
+      "direct": {
+        "correction_eligible": 0,
+        "explicit_stop_action_misses": 0,
+        "feedback_valid": 0,
+        "final_aligned": 0,
+        "initial_aligned": 0,
+        "initial_alignment_fraction_all_planned": null,
+        "initial_alignment_fraction_valid": null,
+        "invalid_or_error": 0,
+        "metadata": {
+          "cost_usd": {
+            "known_n": 0,
+            "total": null
+          },
+          "elapsed_ms": {
+            "known_n": 0,
+            "total": null
+          },
+          "input_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "output_tokens": {
+            "known_n": 0,
+            "total": null
+          },
+          "total_tokens": {
+            "known_n": 0,
+            "total": null
+          }
+        },
+        "missed_clarify": 0,
+        "parameter_application_counts": {
+          "max_output_tokens_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 0
+          },
+          "seed_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 0
+          },
+          "temperature_applied": {
+            "false": 0,
+            "true": 0,
+            "unknown": 0
+          }
+        },
+        "planned": 16,
+        "recovered": 0,
+        "supplied_kind": 0,
+        "unnecessary_clarify": 0,
+        "valid_structured_replies": 0
+      }
+    }
+  }
+}

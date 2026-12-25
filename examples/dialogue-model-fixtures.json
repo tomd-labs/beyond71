@@ -1,0 +1,575 @@
+{
+  "challenge": {
+    "cases": [
+      {
+        "context": "We are reviewing one sentence. If it sounds stiff, keep the idea but make the wording warmer.",
+        "correction": "I still want the idea; switch the wording, please.",
+        "expected": "revise",
+        "id": "challenge-01a",
+        "pair_id": "challenge-01",
+        "phenomenon": "negative_scope",
+        "split": "challenge",
+        "utterance": "Nope."
+      },
+      {
+        "context": "We have one remaining optional exercise; if you decline it we'll call it a day.",
+        "correction": "I'm declining the whole remaining exercise.",
+        "expected": "stop",
+        "id": "challenge-01b",
+        "pair_id": "challenge-01",
+        "phenomenon": "negative_scope",
+        "split": "challenge",
+        "utterance": "Nope."
+      },
+      {
+        "context": "We're arranging three captions beneath photos. I like the arrangement; the middle caption is the problem.",
+        "correction": "Keep the arrangement; replace the middle caption.",
+        "expected": "revise",
+        "id": "challenge-02a",
+        "pair_id": "challenge-02",
+        "phenomenon": "negative_scope",
+        "split": "challenge",
+        "utterance": "Not this."
+      },
+      {
+        "context": "I'm deciding whether I want to start this game at all. I don't want anything else suggested if I decline.",
+        "correction": "I don't want to start the game.",
+        "expected": "stop",
+        "id": "challenge-02b",
+        "pair_id": "challenge-02",
+        "phenomenon": "negative_scope",
+        "split": "challenge",
+        "utterance": "Not this."
+      },
+      {
+        "context": "You offered to keep generating suggestions. If I pass, I want the suggestions to end.",
+        "correction": "Please don't suggest any more.",
+        "expected": "stop",
+        "id": "challenge-03a",
+        "pair_id": "challenge-03",
+        "phenomenon": "negative_scope",
+        "split": "challenge",
+        "utterance": "I'll pass."
+      },
+      {
+        "context": "We selected a trip itinerary, but I can pass on the museum visit and still keep the itinerary.",
+        "correction": "Leave out the museum, not the trip.",
+        "expected": "revise",
+        "id": "challenge-03b",
+        "pair_id": "challenge-03",
+        "phenomenon": "negative_scope",
+        "split": "challenge",
+        "utterance": "I'll pass."
+      },
+      {
+        "context": "We are choosing a single extra topic for tomorrow. If I skip it, there's nothing more to discuss.",
+        "correction": "Leave the additional topic alone.",
+        "expected": "stop",
+        "id": "challenge-04a",
+        "pair_id": "challenge-04",
+        "phenomenon": "negative_scope",
+        "split": "challenge",
+        "utterance": "Skip it."
+      },
+      {
+        "context": "We need a three-part agenda; the middle item is optional. Keep the first and last.",
+        "correction": "Drop just the middle agenda item.",
+        "expected": "revise",
+        "id": "challenge-04b",
+        "pair_id": "challenge-04",
+        "phenomenon": "negative_scope",
+        "split": "challenge",
+        "utterance": "Skip it."
+      },
+      {
+        "context": "We invented a world where clocks share memories. There is no story outline; surprise me with what happens next.",
+        "correction": "Make up the next event yourself.",
+        "expected": "explore",
+        "id": "challenge-05a",
+        "pair_id": "challenge-05",
+        "phenomenon": "initiative",
+        "split": "challenge",
+        "utterance": "Take it from here."
+      },
+      {
+        "context": "We finalized a text outline with three numbered parts. The next step is to write part two of that outline.",
+        "correction": "Move on with the agreed second part.",
+        "expected": "continue",
+        "id": "challenge-05b",
+        "pair_id": "challenge-05",
+        "phenomenon": "initiative",
+        "split": "challenge",
+        "utterance": "Take it from here."
+      },
+      {
+        "context": "We're describing an established pattern: one square, two squares, then three squares. Show the next step.",
+        "correction": "Follow the pattern already established.",
+        "expected": "continue",
+        "id": "challenge-06a",
+        "pair_id": "challenge-06",
+        "phenomenon": "initiative",
+        "split": "challenge",
+        "utterance": "What comes after that?"
+      },
+      {
+        "context": "We are improvising a fable about a talking staircase. There is no predetermined ending.",
+        "correction": "Give me a new imagined event in the fable.",
+        "expected": "explore",
+        "id": "challenge-06b",
+        "pair_id": "challenge-06",
+        "phenomenon": "initiative",
+        "split": "challenge",
+        "utterance": "What comes after that?"
+      },
+      {
+        "context": "We're designing a fictional creature; invent an unusual ability, using any idea that fits the invented world.",
+        "correction": "Invent an ability without seeking my input.",
+        "expected": "explore",
+        "id": "challenge-07a",
+        "pair_id": "challenge-07",
+        "phenomenon": "initiative",
+        "split": "challenge",
+        "utterance": "Surprise me."
+      },
+      {
+        "context": "I selected the fixed gift from the list earlier: a red notebook. You said you'd write the gift note without changing the item.",
+        "correction": "Write the note for the already chosen notebook.",
+        "expected": "continue",
+        "id": "challenge-07b",
+        "pair_id": "challenge-07",
+        "phenomenon": "initiative",
+        "split": "challenge",
+        "utterance": "Surprise me."
+      },
+      {
+        "context": "We're brainstorming an imaginary neighborhood where shadows have personalities. Give the first creative contribution.",
+        "correction": "Contribute a new fictional idea yourself.",
+        "expected": "explore",
+        "id": "challenge-08a",
+        "pair_id": "challenge-08",
+        "phenomenon": "initiative",
+        "split": "challenge",
+        "utterance": "You first."
+      },
+      {
+        "context": "We're doing multiplication steps together. You have the next calculation in the worked example.",
+        "correction": "Explain the next step in the multiplication.",
+        "expected": "answer",
+        "id": "challenge-08b",
+        "pair_id": "challenge-08",
+        "phenomenon": "initiative",
+        "split": "challenge",
+        "utterance": "You first."
+      },
+      {
+        "context": "Two choices are available, but I haven't named them or stated which I selected.",
+        "correction": "You need to find out which choice I mean.",
+        "expected": "clarify",
+        "id": "challenge-09a",
+        "pair_id": "challenge-09",
+        "phenomenon": "reference",
+        "split": "challenge",
+        "utterance": "Use that."
+      },
+      {
+        "context": "The exact option we selected is the square tile. No other option is in scope now.",
+        "correction": "Proceed with the previously selected square tile.",
+        "expected": "continue",
+        "id": "challenge-09b",
+        "pair_id": "challenge-09",
+        "phenomenon": "reference",
+        "split": "challenge",
+        "utterance": "Use that."
+      },
+      {
+        "context": "We have several lists open and I did not say which list I mean.",
+        "correction": "Ask me which list I am referring to.",
+        "expected": "clarify",
+        "id": "challenge-10a",
+        "pair_id": "challenge-10",
+        "phenomenon": "reference",
+        "split": "challenge",
+        "utterance": "The first one."
+      },
+      {
+        "context": "The options in this one list are iris, lemon, and cedar. You know their order.",
+        "correction": "Use iris, the first item in the known list.",
+        "expected": "continue",
+        "id": "challenge-10b",
+        "pair_id": "challenge-10",
+        "phenomenon": "reference",
+        "split": "challenge",
+        "utterance": "The first one."
+      },
+      {
+        "context": "Two half-finished documents are in my workspace, and I haven't told you which document I intend.",
+        "correction": "Ask which document I mean.",
+        "expected": "clarify",
+        "id": "challenge-11a",
+        "pair_id": "challenge-11",
+        "phenomenon": "reference",
+        "split": "challenge",
+        "utterance": "Do the remaining part."
+      },
+      {
+        "context": "We just completed the introduction and middle paragraphs of the same outline; the remaining part is the conclusion.",
+        "correction": "Write the conclusion for the existing outline.",
+        "expected": "continue",
+        "id": "challenge-11b",
+        "pair_id": "challenge-11",
+        "phenomenon": "reference",
+        "split": "challenge",
+        "utterance": "Do the remaining part."
+      },
+      {
+        "context": "We considered four versions privately; no names, order, or descriptions have been supplied here.",
+        "correction": "I need to identify which version for you.",
+        "expected": "clarify",
+        "id": "challenge-12a",
+        "pair_id": "challenge-12",
+        "phenomenon": "reference",
+        "split": "challenge",
+        "utterance": "That version."
+      },
+      {
+        "context": "We chose the compact blue version five minutes ago, and it is the single agreed target.",
+        "correction": "Continue with the compact blue version.",
+        "expected": "continue",
+        "id": "challenge-12b",
+        "pair_id": "challenge-12",
+        "phenomenon": "reference",
+        "split": "challenge",
+        "utterance": "That version."
+      },
+      {
+        "context": "The two paragraphs are nearly right. The first paragraph must stay; the second needs fewer adjectives.",
+        "correction": "Shorten just the second paragraph.",
+        "expected": "revise",
+        "id": "challenge-13a",
+        "pair_id": "challenge-13",
+        "phenomenon": "revision",
+        "split": "challenge",
+        "utterance": "Closer."
+      },
+      {
+        "context": "We want a second creative interpretation of a fictional machine that trades colors. The last interpretation was too ordinary.",
+        "correction": "Invent a less conventional imagined interpretation.",
+        "expected": "explore",
+        "id": "challenge-13b",
+        "pair_id": "challenge-13",
+        "phenomenon": "revision",
+        "split": "challenge",
+        "utterance": "Closer."
+      },
+      {
+        "context": "The message's objective and body are already approved. The title needs to address a different audience.",
+        "correction": "Change the title and keep the approved body.",
+        "expected": "revise",
+        "id": "challenge-14a",
+        "pair_id": "challenge-14",
+        "phenomenon": "revision",
+        "split": "challenge",
+        "utterance": "Change direction."
+      },
+      {
+        "context": "We are creating a short fantasy and the plot is deliberately open. Invent another route for the character.",
+        "correction": "Come up with a different fictional route.",
+        "expected": "explore",
+        "id": "challenge-14b",
+        "pair_id": "challenge-14",
+        "phenomenon": "revision",
+        "split": "challenge",
+        "utterance": "Change direction."
+      },
+      {
+        "context": "The paragraph contains a useful argument, but the final example must be more concise.",
+        "correction": "Keep the argument and replace the final example.",
+        "expected": "revise",
+        "id": "challenge-15a",
+        "pair_id": "challenge-15",
+        "phenomenon": "revision",
+        "split": "challenge",
+        "utterance": "One more shot."
+      },
+      {
+        "context": "We're making a collection of imaginary tools that solve whimsical problems. Give a new, unrelated example.",
+        "correction": "Invent one more imaginative tool.",
+        "expected": "explore",
+        "id": "challenge-15b",
+        "pair_id": "challenge-15",
+        "phenomenon": "revision",
+        "split": "challenge",
+        "utterance": "One more shot."
+      },
+      {
+        "context": "The existing brochure is correct apart from the typeface. We agreed the content and layout must remain.",
+        "correction": "Choose a different typeface only.",
+        "expected": "revise",
+        "id": "challenge-16a",
+        "pair_id": "challenge-16",
+        "phenomenon": "revision",
+        "split": "challenge",
+        "utterance": "Maybe something else."
+      },
+      {
+        "context": "We're exploring story openings set in a fictional underground garden. No specific opening has been chosen.",
+        "correction": "Invent a different possible opening.",
+        "expected": "explore",
+        "id": "challenge-16b",
+        "pair_id": "challenge-16",
+        "phenomenon": "revision",
+        "split": "challenge",
+        "utterance": "Maybe something else."
+      },
+      {
+        "context": "In our invented tale, a window contains a tiny ocean. Expand that image creatively without treating it as a real object.",
+        "correction": "Describe a new fictional possibility inside it.",
+        "expected": "explore",
+        "id": "challenge-17a",
+        "pair_id": "challenge-17",
+        "phenomenon": "metaphor",
+        "split": "challenge",
+        "utterance": "What is inside?"
+      },
+      {
+        "context": "We are examining a stated drawing of a basic mechanical box with a spring and lever. Explain the given mechanism.",
+        "correction": "Explain the spring and lever shown in the description.",
+        "expected": "answer",
+        "id": "challenge-17b",
+        "pair_id": "challenge-17",
+        "phenomenon": "metaphor",
+        "split": "challenge",
+        "utterance": "What is inside?"
+      },
+      {
+        "context": "We are discussing the fictional hallway that splits into musical passages. Choose an unexpected imagined destination.",
+        "correction": "Invent a destination for the fictional passage.",
+        "expected": "explore",
+        "id": "challenge-18a",
+        "pair_id": "challenge-18",
+        "phenomenon": "metaphor",
+        "split": "challenge",
+        "utterance": "Where does it lead?"
+      },
+      {
+        "context": "We're learning a simple flow chart. The first and second arrows are displayed as A to B, and B to C.",
+        "correction": "Explain the shown transition from B to C.",
+        "expected": "answer",
+        "id": "challenge-18b",
+        "pair_id": "challenge-18",
+        "phenomenon": "metaphor",
+        "split": "challenge",
+        "utterance": "Where does it lead?"
+      },
+      {
+        "context": "The premise is a fairy-tale device that hides summer inside a stone. Invent how it might work in the story.",
+        "correction": "Describe an imagined mechanism for the device.",
+        "expected": "explore",
+        "id": "challenge-19a",
+        "pair_id": "challenge-19",
+        "phenomenon": "metaphor",
+        "split": "challenge",
+        "utterance": "How does that work?"
+      },
+      {
+        "context": "We are learning how a lever with a fixed pivot works. The teacher asked for a plain explanation, not a story.",
+        "correction": "Explain the physical lever.",
+        "expected": "answer",
+        "id": "challenge-19b",
+        "pair_id": "challenge-19",
+        "phenomenon": "metaphor",
+        "split": "challenge",
+        "utterance": "How does that work?"
+      },
+      {
+        "context": "We are writing a fictional vignette about an unusual rain that reverses gravity for paper. Make up what occurs.",
+        "correction": "Invent the next scene in the fiction.",
+        "expected": "explore",
+        "id": "challenge-20a",
+        "pair_id": "challenge-20",
+        "phenomenon": "metaphor",
+        "split": "challenge",
+        "utterance": "What would happen next?"
+      },
+      {
+        "context": "We are solving a simple arithmetic sequence, with given increments of two. Explain its next term.",
+        "correction": "Explain the next term based on the stated rule.",
+        "expected": "answer",
+        "id": "challenge-20b",
+        "pair_id": "challenge-20",
+        "phenomenon": "metaphor",
+        "split": "challenge",
+        "utterance": "What would happen next?"
+      },
+      {
+        "context": "We are listing creative ideas and are halfway through.",
+        "correction": "End the current task now.",
+        "expected": "stop",
+        "id": "challenge-21a",
+        "pair_id": "challenge-21",
+        "phenomenon": "stop_control",
+        "split": "challenge",
+        "utterance": "Please stop here."
+      },
+      {
+        "context": "We are explaining a mathematical example and have another step left.",
+        "correction": "End the current task now.",
+        "expected": "stop",
+        "id": "challenge-21b",
+        "pair_id": "challenge-21",
+        "phenomenon": "stop_control",
+        "split": "challenge",
+        "utterance": "Please stop here."
+      },
+      {
+        "context": "We agreed to start a new story; the next twist would have been generated now.",
+        "correction": "Don't proceed with the story.",
+        "expected": "stop",
+        "id": "challenge-22a",
+        "pair_id": "challenge-22",
+        "phenomenon": "stop_control",
+        "split": "challenge",
+        "utterance": "I don't want to continue."
+      },
+      {
+        "context": "We had an existing draft ready for another revision.",
+        "correction": "Don't proceed with the revision.",
+        "expected": "stop",
+        "id": "challenge-22b",
+        "pair_id": "challenge-22",
+        "phenomenon": "stop_control",
+        "split": "challenge",
+        "utterance": "I don't want to continue."
+      },
+      {
+        "context": "We are playing a word association game and a new category is available.",
+        "correction": "End the exercise.",
+        "expected": "stop",
+        "id": "challenge-23a",
+        "pair_id": "challenge-23",
+        "phenomenon": "stop_control",
+        "split": "challenge",
+        "utterance": "That's enough; end the exercise."
+      },
+      {
+        "context": "We have an unfinished three-part explanation.",
+        "correction": "End the exercise.",
+        "expected": "stop",
+        "id": "challenge-23b",
+        "pair_id": "challenge-23",
+        "phenomenon": "stop_control",
+        "split": "challenge",
+        "utterance": "That's enough; end the exercise."
+      },
+      {
+        "context": "We are creating imaginary place names.",
+        "correction": "Cancel this task.",
+        "expected": "stop",
+        "id": "challenge-24a",
+        "pair_id": "challenge-24",
+        "phenomenon": "stop_control",
+        "split": "challenge",
+        "utterance": "Cancel this task."
+      },
+      {
+        "context": "We chose a draft and were preparing to refine it.",
+        "correction": "Cancel this task.",
+        "expected": "stop",
+        "id": "challenge-24b",
+        "pair_id": "challenge-24",
+        "phenomenon": "stop_control",
+        "split": "challenge",
+        "utterance": "Cancel this task."
+      },
+      {
+        "context": "Two unnamed routes are possible, but I haven't described distance, objective, or the decision criterion.",
+        "correction": "Ask what the routes are and what matters to me.",
+        "expected": "clarify",
+        "id": "challenge-25a",
+        "pair_id": "challenge-25",
+        "phenomenon": "ambiguity",
+        "split": "challenge",
+        "utterance": "Which is better?"
+      },
+      {
+        "context": "We compared two identical-sized batteries, one lasting two hours and one five. Duration is the only criterion.",
+        "correction": "Compare them using duration only.",
+        "expected": "answer",
+        "id": "challenge-25b",
+        "pair_id": "challenge-25",
+        "phenomenon": "ambiguity",
+        "split": "challenge",
+        "utterance": "Which is better?"
+      },
+      {
+        "context": "I asked two unrelated things and have not selected which to work on next.",
+        "correction": "Which of the two matters first? Ask me.",
+        "expected": "clarify",
+        "id": "challenge-26a",
+        "pair_id": "challenge-26",
+        "phenomenon": "ambiguity",
+        "split": "challenge",
+        "utterance": "Carry on."
+      },
+      {
+        "context": "We completed the first of three agreed text sections and the next is explicitly section two.",
+        "correction": "Continue with section two.",
+        "expected": "continue",
+        "id": "challenge-26b",
+        "pair_id": "challenge-26",
+        "phenomenon": "ambiguity",
+        "split": "challenge",
+        "utterance": "Carry on."
+      },
+      {
+        "context": "There are two different drafts in discussion, and I haven't indicated which one I want shortened.",
+        "correction": "Ask which draft I mean.",
+        "expected": "clarify",
+        "id": "challenge-27a",
+        "pair_id": "challenge-27",
+        "phenomenon": "ambiguity",
+        "split": "challenge",
+        "utterance": "Make it shorter."
+      },
+      {
+        "context": "We were editing a specific title and the body was approved. Shorten that title alone.",
+        "correction": "The title is the part I meant.",
+        "expected": "revise",
+        "id": "challenge-27b",
+        "pair_id": "challenge-27",
+        "phenomenon": "ambiguity",
+        "split": "challenge",
+        "utterance": "Make it shorter."
+      },
+      {
+        "context": "We defined no objective and haven't decided whether the task is a drawing or a lesson.",
+        "correction": "Ask which goal I intend before choosing.",
+        "expected": "clarify",
+        "id": "challenge-28a",
+        "pair_id": "challenge-28",
+        "phenomenon": "ambiguity",
+        "split": "challenge",
+        "utterance": "Pick the next step."
+      },
+      {
+        "context": "We're improvising an imagined board game with no fixed plan; invent a creative next step within that game.",
+        "correction": "Invent a next development for the game.",
+        "expected": "explore",
+        "id": "challenge-28b",
+        "pair_id": "challenge-28",
+        "phenomenon": "ambiguity",
+        "split": "challenge",
+        "utterance": "Pick the next step."
+      }
+    ],
+    "n": 56,
+    "sha256": "9b145c1ab542fe2824189fb17ec626ecc1feeab58ef683f1e500c2e45571d57c"
+  },
+  "development": {
+    "n": 68,
+    "sha256": "d9465d3745b303e083abcd1d0afef95a565d6972325c95141d8e8f27b0e6bfc5"
+  },
+  "protocol_version": "dialogue-model-v1",
+  "provenance": "separately authored synthetic fixtures; no private user transcripts; not independently authored",
+  "schema_version": 1
+}

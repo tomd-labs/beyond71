@@ -48,6 +48,10 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 
 **The goal is defined. The way is discovered.** [Read the research note](docs/open-context-improvisation.md): a qualitative analysis of premature interpretation, initiative, active perception and adaptation, linked to reproducible synthetic results and proposed experiments on cross-environment transfer and conversational context. Two follow-up pilots now have reproducible results: [cross-family improvisation](docs/transfer-experiment.md) (700 matched synthetic worlds) and [conversational context](docs/dialogue-experiment.md) (56 synthetic action-label cases). Both report negative results; the dialogue pilot is a reference-policy benchmark, not an LLM or human evaluation.
 
+## Model-response evaluation protocol
+
+[Evaluate real model responses](docs/dialogue-model-evaluation.md): a provider-neutral, versioned harness with 56 synthetic held-out challenge cases, separated scoring labels, matched prompts and blinded rating support. An exploratory same-family smoke check ingested three valid responses for **one case**, out of 48 planned pilot requests; it is not a confirmatory model comparison. Independent replication and a version-pinned full run are still needed.
+
 ## New experiment: The Last 71 Seconds
 
 [Explore the compositional improvisation benchmark](docs/escape-experiment.md). There is no scripted solution: the agent generates combinations of available abstract symbols and learns from their actual simulated effects. All four policies share the same time and resource budgets. A horizon variant forecasts future access loss from public dynamics and compares two moves rather than one.
