@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Configure reproducible, paired synthetic experiments in Beyond71 Experiment Studio.">
+<meta name="theme-color" content="#142a2d"><title>Beyond71 — Experiment Studio</title>
+<link rel="icon" href="brand.svg"><link rel="stylesheet" href="studio.css">
+<script defer src="engine.js"></script><script defer src="studio.js"></script>
+</head>
+<body>
+<a class="skip" href="#configure">Skip to configuration</a>
+<header><a class="lockup" href="./" aria-label="Beyond71 Experiment Studio"><img src="brand.svg" alt="" width="42" height="42"><span>Beyond<span class="accent">71</span><small>EXPERIMENT STUDIO</small></span></a>
+<nav aria-label="Project"><a href="../demo/">Experience lab</a><a href="https://github.com/tomd-labs/beyond71">Source ↗</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="eyebrow"><span class="dot"></span> OPEN RESEARCH / BROWSER BENCHMARK</p><h1>Test the idea.<br><em>Trust the evidence.</em></h1>
+<p class="lede">Choose a synthetic world. Compare decision policies under the exact same conditions. See where imagination helps, and where it misleads.</p>
+<a class="button primary" href="#configure">Configure experiment ↓</a></div>
+<aside class="hero-card"><span>THE EXPERIENCE LOOP</span><div class="flow"><b>01</b><strong>Observe</strong><small>Public cues + context</small></div><div class="flow"><b>02</b><strong>Imagine</strong><small>Predict before action</small></div><div class="flow"><b>03</b><strong>Test</strong><small>Execute one choice</small></div><div class="flow"><b>04</b><strong>Revise</strong><small>Record only feedback</small></div></aside>
+</section>
+<section class="workspace" id="configure">
+<aside class="panel settings">
+<h2>Experiment setup</h2><p class="subtle">All computation happens locally. No accounts or APIs.</p>
+<form id="config">
+<label for="scenario">Scenario</label><select id="scenario"><option value="stationary">Stationary · informative cues</option><option value="drift" selected>Hidden shift · initially informative cues</option><option value="noisy">Stationary · independent cues</option><option value="misleading">Stationary · reversed cues</option></select>
+<p id="scenario-note" class="note"></p>
+<div class="inputs"><div><label for="seed">Starting seed</label><input id="seed" type="number" required min="0" max="4294967295" value="71" step="1"></div><div><label for="trials">Paired trials</label><input id="trials" type="number" required min="1" max="120" value="60" step="1"></div></div>
+<label for="steps">Decisions per trial</label><input id="steps" type="number" required min="12" max="200" value="71" step="1">
+<fieldset><legend>Policies to compare</legend>
+<label class="check"><input type="checkbox" name="policy" value="fixed" checked><span>Fixed cue rule<small>Commits to the public clue.</small></span></label>
+<label class="check"><input type="checkbox" name="policy" value="feedback" checked><span>Feedback only<small>Explores without a clue prior.</small></span></label>
+<label class="check"><input type="checkbox" name="policy" value="prior" checked><span>Fixed prior<small>Uses a fixed clue strength.</small></span></label>
+<label class="check"><input type="checkbox" name="policy" value="calibrated" checked><span>Adaptive prior<small>Reweights a fallible clue using errors.</small></span></label>
+</fieldset>
+<label for="baseline">Comparison baseline</label><select id="baseline"><option value="feedback" selected>Feedback only</option><option value="fixed">Fixed cue rule</option><option value="prior">Fixed prior</option><option value="calibrated">Adaptive prior</option></select>
+<button class="primary run" type="submit">Run paired experiment →</button>
+</form>
+<p class="subtle">Max 120 × 200 decisions per policy. Reuse the same configuration to reproduce the same data.</p>
+</aside>
+<section class="panel results" aria-labelledby="results-title">
+<div class="result-head"><div><p class="eyebrow">LIVE RESULTS</p><h2 id="results-title">Your evidence</h2></div><button class="secondary" type="button" id="download" disabled>JSON ↓</button></div>
+<p class="status" id="status" role="status" aria-live="polite">Ready to run.</p>
+<div id="result-body"><div class="empty-state"><b>01 → 04</b><h3>No run yet</h3><p>Run a comparison to see paired outcomes, prediction error and the first trial’s observed feedback.</p></div></div>
+</section>
+</section>
+<section class="about"><div class="panel"><p class="eyebrow">METHOD</p><h2>A fair, bounded comparison</h2><p>Each selected policy sees the same public cues and exogenous context schedule. Each has one chosen observation per decision. Rewards for all potential actions are generated before any policy acts, so a policy's choices cannot change another policy's world.</p><p>The fixed baseline intentionally does not learn; feedback policies use a 12-observation per-context/action memory. The prior is an engineered signal, and its adaptive weight is heuristic, not calibrated statistical confidence. Prediction errors compare the actions actually chosen, not a common action set. These local simulations are distinct from the published Python studies.</p><a href="https://github.com/tomd-labs/beyond71/blob/main/docs/open-context-improvisation.md">Research method ↗</a></div>
+<div class="panel product"><p class="eyebrow">PRODUCT DIRECTION</p><h2>Open research, practical workflows</h2><p><strong>Research Lab · available now</strong><br>This browser studio, research code and documentation remain publicly available under MIT, including commercial use subject to its terms.</p><p><strong>Beyond71 Pro · proposed, not available</strong><br>Future separately developed workflows, private evaluation services, and business reporting could be offered under their own terms, without restricting existing MIT rights.</p><a href="https://github.com/tomd-labs/beyond71/blob/main/LICENSE">Read the MIT license ↗</a><small>No payments, account creation, subscription or product availability claim.</small></div></section>
+</main>
+<footer><img src="brand.svg" alt="" width="30" height="30"><strong>Beyond71</strong><span>Intelligence Through Experience</span><small>Fictional synthetic research · not AGI or real-world safety advice.</small></footer>
+<noscript><p>JavaScript is required for this simulation. The original published research is linked above.</p></noscript>
+</body></html>

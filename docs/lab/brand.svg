@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+<title>Beyond71 experiment mark</title><rect width="64" height="64" rx="15" fill="#142a2d"/>
+<path d="M16 21h22L24 45M45 21v24" stroke="#a6edce" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="45" cy="13" r="3" fill="#fcbf8b"/>
+<path d="M14 50a23 23 0 0 0 35-1" stroke="#a6edce" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="3 4" stroke-linecap="round"/>
+</svg>

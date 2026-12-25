@@ -1,12 +1,14 @@
 # Beyond71 — Intelligence Through Experience
 
+![Beyond71: a maze with alternate paths and the words The goal is defined. The way is discovered.](docs/assets/beyond71-cover.jpg)
+
 **Researching how a decision system can learn context-sensitive intuition from experience, imagine alternatives, and revise its decisions when the world changes.**
 
 > **What if intelligence could learn from what has not happened yet?**
 >
 > Beyond71 explores how imagined alternatives can become testable hypotheses, then examines which ones deserve our trust.
 
-[Live demo](https://tomd-labs.github.io/beyond71/demo/) · [Latest experiment](docs/escape-experiment.md) · [New research framework](docs/open-context-improvisation.md) · [Research roadmap](docs/roadmap.md) · [Join the discussion](https://github.com/tomd-labs/beyond71/discussions/4)
+[Experiment Studio](https://tomd-labs.github.io/beyond71/lab/) · [Live demo](https://tomd-labs.github.io/beyond71/demo/) · [Latest experiment](docs/escape-experiment.md) · [New research framework](docs/open-context-improvisation.md) · [Research roadmap](docs/roadmap.md) · [Join the discussion](https://github.com/tomd-labs/beyond71/discussions/4)
 
 ## Start here
 
@@ -28,6 +30,10 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 **[Try the live interactive browser demo](https://tomd-labs.github.io/beyond71/demo/)** — choose a context, imagine an action, execute synthetic feedback, and download a versioned experience log.
 
 [Download the standalone benchmark report](examples/benchmark.html) and open it locally in a browser. No network, API, or installation is required to view it.
+
+## Interactive Experiment Studio
+
+[Run a reproducible paired experiment in your browser](https://tomd-labs.github.io/beyond71/lab/): choose scenario, seed, time horizon, trials and reference policies, inspect paired differences and export JSON. The Studio uses a separate deterministic synthetic browser engine; its results are not the published Python benchmarks or live model evaluations. [Method and limitations](docs/lab/README.md).
 
 ## What is implemented
 
@@ -227,3 +233,7 @@ Beyond71 is an exploration of how to design measurable experiments on experience
 ## Contributing
 
 Ideas, reproducible bug reports, experimental results and pull requests are welcome. See the [research roadmap](docs/roadmap.md) and [contributor guide](CONTRIBUTING.md). Please use synthetic or appropriately authorized data, and explain the test evidence and limitations of changes. The project code and documentation are licensed under the [MIT License](LICENSE). This license does not grant rights to any third-party content or to real personal data.
+
+## Research and commercial roadmap
+
+Beyond71’s public research code and documentation remain under the [MIT License](LICENSE), including commercial use under its terms. Future independently developed commercial products, services and optional extensions may be offered under separate terms. Any such terms will not restrict rights already granted by the MIT License. A commercial product is not yet available; no payment, token, or marketplace integration is implemented. The new cover illustration is a separate visual asset; rights in it, to the extent protected by applicable law, are reserved. This notice does not restrict MIT-licensed code or documentation.
