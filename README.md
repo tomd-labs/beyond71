@@ -1,5 +1,7 @@
 # Beyond71 — Intelligence Through Experience
 
+[Beyond71 research overview — TOMD Labs](https://tomdlabs.com/research/beyond71/)
+
 ![Beyond71: a maze with alternate paths and the words The goal is defined. The way is discovered.](docs/assets/beyond71-cover.jpg)
 
 **Researching how a decision system can learn context-sensitive intuition from experience, imagine alternatives, and revise its decisions when the world changes.**
