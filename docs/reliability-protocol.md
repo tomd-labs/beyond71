@@ -1,0 +1,15 @@
+# Controlled clue reliability: evaluation protocol
+
+Protocol fixed before the reserved evaluation run; this is not an externally timestamped preregistration. The only development execution was a three-world smoke test at seed 93000 with horizon 12 in the stationary condition. Evaluate on two disjoint reserved batches, seeds 94000–94099 and 95000–95099, each containing 100 matched worlds per stationary/drift scenario. Report each batch separately; do not tune on evaluation results.
+
+## Controlled manipulation
+
+Three contexts, four abstract actions. Per seed, a latent RNG determines action costs, context-specific benefits, the context sequence and every possible action's noisy net-utility feedback. Fixed opportunity budget: 71 decisions for each policy, exactly one chosen feedback observation per decision. Utility includes the same fixed action costs for every policy. In drift, benefits rotate among actions at the midpoint; costs stay fixed. No actual physical system is modeled.
+
+For each context, a separate RNG draws one common uniform number and one incorrect action uniformly among the other three. At target reliability p, reveal the best initial net-utility action when the uniform draw is below p, otherwise reveal the same incorrect action. Vary only this threshold: 0, .25, .5, .75, 1. With four actions, .25 is chance. All five levels reuse identical latent worlds, feedback schedules and common cue draws. Reliability concerns initial preferences; after drift a formerly correct clue may no longer be valid. Record realized cue correctness.
+
+Policies: fixed cue-only rule, feedback-only, fixed cue prior, adaptive prior (shrinks/reweights based on relative recent absolute selected-action prediction errors), and explicit zero-prior ablation. All receive the same public context/cue and chosen feedback; feedback-only and zero-prior intentionally ignore the cue. Hypotheses do not update observations. The comparator receives no hidden expected value or reliability parameter; internal diagnostics may calculate oracle regret separately after a decision.
+
+Primary endpoint: mean utility delta of adaptive prior versus feedback-only per reliability, separately by scenario and seed batch. Secondary endpoints: fixed-prior delta; cue-only rule; paired wins, losses and ties; regret against the hidden best action; first/second-half utility; prediction mean squared error and average prior weight. Paired descriptive 95% bootstrap intervals use 1,000 deterministic resamples of per-world utility deltas, not multiplicity-adjusted. Zero-prior must match feedback-only exactly on outcome metrics. Feedback-only outcomes must be invariant across cue levels.
+
+Hypothesis: conditioning imagination on clue reliability improves net utility when cues are strong, and adaptive weighting may mitigate harm when cues mislead. A negative adaptive-prior delta in low reliability, or no consistent improvement over fixed prior, challenges the stronger adaptation hypothesis. Report all conditions and both batches. This experiment tests a bounded heuristic in synthetic worlds; it does not establish general intelligence.

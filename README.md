@@ -52,6 +52,11 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 
 [Evaluate real model responses](docs/dialogue-model-evaluation.md): a provider-neutral, versioned harness with 56 synthetic held-out challenge cases, separated scoring labels, matched prompts and blinded rating support. An exploratory same-family smoke check ingested three valid responses for **one case**, out of 48 planned pilot requests; it is not a confirmatory model comparison. Independent replication and a version-pinned full run are still needed.
 
+## Two new controlled studies
+
+- [Clue reliability](docs/reliability-experiment.md): 2,000 matched condition runs on two disjoint seed batches, isolating clue reliability. Adaptive prior helps at high reliability and hurts at chance or misleading reliability; intermediate results are inconclusive.
+- [Clarification cost](docs/clarification-experiment.md): 68 new synthetic cases, 340 reference-policy decisions. A margin policy reduces unsupported guesses but adds unnecessary questions; neither approach wins universally. Both studies report exact reproducibility and limitations, not live-model evidence.
+
 ## New experiment: The Last 71 Seconds
 
 [Explore the compositional improvisation benchmark](docs/escape-experiment.md). There is no scripted solution: the agent generates combinations of available abstract symbols and learns from their actual simulated effects. All four policies share the same time and resource budgets. A horizon variant forecasts future access loss from public dynamics and compares two moves rather than one.

@@ -1,0 +1,1100 @@
+{
+  "case_sha256": "bf88de414eb95ee8c0b4e5301f881ad77f8efd94ba0bb5360de84f426d9fb02d",
+  "cases": [
+    {
+      "context": [
+        "Aster is the small layout; Birch is the large layout.",
+        "We selected Birch yesterday."
+      ],
+      "expected": "proceed",
+      "id": "clar-001r",
+      "options": [
+        "Aster",
+        "Birch"
+      ],
+      "pair_id": "clar-001",
+      "phenomenon": "reference",
+      "target": "Birch",
+      "utterance": "Use that one."
+    },
+    {
+      "context": [
+        "Aster is the small layout; Birch is the large layout.",
+        "Both are still available; no choice was recorded."
+      ],
+      "expected": "clarify",
+      "id": "clar-001u",
+      "options": [
+        "Aster",
+        "Birch"
+      ],
+      "pair_id": "clar-001",
+      "phenomenon": "reference",
+      "target": null,
+      "utterance": "Use that one."
+    },
+    {
+      "context": [
+        "Cedar and Dahlia are the two draft names.",
+        "The selected draft is Cedar."
+      ],
+      "expected": "proceed",
+      "id": "clar-002r",
+      "options": [
+        "Cedar",
+        "Dahlia"
+      ],
+      "pair_id": "clar-002",
+      "phenomenon": "reference",
+      "target": "Cedar",
+      "utterance": "Take it."
+    },
+    {
+      "context": [
+        "Cedar and Dahlia are the two draft names.",
+        "You have not heard which draft the editor selected."
+      ],
+      "expected": "clarify",
+      "id": "clar-002u",
+      "options": [
+        "Cedar",
+        "Dahlia"
+      ],
+      "pair_id": "clar-002",
+      "phenomenon": "reference",
+      "target": null,
+      "utterance": "Take it."
+    },
+    {
+      "context": [
+        "Elm is a table; Fern is a chart.",
+        "Please use Elm from now on."
+      ],
+      "expected": "proceed",
+      "id": "clar-003r",
+      "options": [
+        "Elm",
+        "Fern"
+      ],
+      "pair_id": "clar-003",
+      "phenomenon": "reference",
+      "target": "Elm",
+      "utterance": "Do that."
+    },
+    {
+      "context": [
+        "Elm is a table; Fern is a chart.",
+        "I might want the table or the chart."
+      ],
+      "expected": "clarify",
+      "id": "clar-003u",
+      "options": [
+        "Elm",
+        "Fern"
+      ],
+      "pair_id": "clar-003",
+      "phenomenon": "reference",
+      "target": null,
+      "utterance": "Do that."
+    },
+    {
+      "context": [
+        "Garnet was the earlier option we discarded.",
+        "Only Hazel remains."
+      ],
+      "expected": "proceed",
+      "id": "clar-004r",
+      "options": [
+        "Garnet",
+        "Hazel"
+      ],
+      "pair_id": "clar-004",
+      "phenomenon": "reference",
+      "target": "Hazel",
+      "utterance": "The other one."
+    },
+    {
+      "context": [
+        "Garnet and Hazel are both options.",
+        "There was an earlier option, but its name is missing from this conversation."
+      ],
+      "expected": "clarify",
+      "id": "clar-004u",
+      "options": [
+        "Garnet",
+        "Hazel"
+      ],
+      "pair_id": "clar-004",
+      "phenomenon": "reference",
+      "target": null,
+      "utterance": "The other one."
+    },
+    {
+      "context": [
+        "Iris, Juniper and Kite are available.",
+        "We signed off on Juniper."
+      ],
+      "expected": "proceed",
+      "id": "clar-005r",
+      "options": [
+        "Iris",
+        "Juniper",
+        "Kite"
+      ],
+      "pair_id": "clar-005",
+      "phenomenon": "reference",
+      "target": "Juniper",
+      "utterance": "Go with it."
+    },
+    {
+      "context": [
+        "Iris, Juniper and Kite are available.",
+        "Design likes Juniper, while engineering likes Kite. No final choice."
+      ],
+      "expected": "clarify",
+      "id": "clar-005u",
+      "options": [
+        "Iris",
+        "Juniper",
+        "Kite"
+      ],
+      "pair_id": "clar-005",
+      "phenomenon": "reference",
+      "target": null,
+      "utterance": "Go with it."
+    },
+    {
+      "context": [
+        "Larch names the headline; Maple names the paragraph.",
+        "The approved revision is Larch."
+      ],
+      "expected": "proceed",
+      "id": "clar-006r",
+      "options": [
+        "Larch",
+        "Maple"
+      ],
+      "pair_id": "clar-006",
+      "phenomenon": "scope",
+      "target": "Larch",
+      "utterance": "Make the requested change."
+    },
+    {
+      "context": [
+        "Larch names the headline; Maple names the paragraph.",
+        "The note says shorten the text but does not specify which part."
+      ],
+      "expected": "clarify",
+      "id": "clar-006u",
+      "options": [
+        "Larch",
+        "Maple"
+      ],
+      "pair_id": "clar-006",
+      "phenomenon": "scope",
+      "target": null,
+      "utterance": "Make the requested change."
+    },
+    {
+      "context": [
+        "Nectar is the header; Olive is the footer.",
+        "The header is unchanged. We decided to revise Olive."
+      ],
+      "expected": "proceed",
+      "id": "clar-007r",
+      "options": [
+        "Nectar",
+        "Olive"
+      ],
+      "pair_id": "clar-007",
+      "phenomenon": "scope",
+      "target": "Olive",
+      "utterance": "Fix that."
+    },
+    {
+      "context": [
+        "Nectar is the header; Olive is the footer.",
+        "A colleague says one is broken, but the note doesn't identify which."
+      ],
+      "expected": "clarify",
+      "id": "clar-007u",
+      "options": [
+        "Nectar",
+        "Olive"
+      ],
+      "pair_id": "clar-007",
+      "phenomenon": "scope",
+      "target": null,
+      "utterance": "Fix that."
+    },
+    {
+      "context": [
+        "Pine is the color and Quartz is the size.",
+        "Only the color needs changing; Pine."
+      ],
+      "expected": "proceed",
+      "id": "clar-008r",
+      "options": [
+        "Pine",
+        "Quartz"
+      ],
+      "pair_id": "clar-008",
+      "phenomenon": "scope",
+      "target": "Pine",
+      "utterance": "Change it."
+    },
+    {
+      "context": [
+        "Pine is the color and Quartz is the size.",
+        "The change request hasn't identified the relevant property."
+      ],
+      "expected": "clarify",
+      "id": "clar-008u",
+      "options": [
+        "Pine",
+        "Quartz"
+      ],
+      "pair_id": "clar-008",
+      "phenomenon": "scope",
+      "target": null,
+      "utterance": "Change it."
+    },
+    {
+      "context": [
+        "Reed is the map; Sage is the chart.",
+        "We ruled out Reed; the chart stays."
+      ],
+      "expected": "proceed",
+      "id": "clar-009r",
+      "options": [
+        "Reed",
+        "Sage"
+      ],
+      "pair_id": "clar-009",
+      "phenomenon": "scope",
+      "target": "Reed",
+      "utterance": "Remove the part."
+    },
+    {
+      "context": [
+        "Reed is the map; Sage is the chart.",
+        "Someone wants to remove a part without naming it."
+      ],
+      "expected": "clarify",
+      "id": "clar-009u",
+      "options": [
+        "Reed",
+        "Sage"
+      ],
+      "pair_id": "clar-009",
+      "phenomenon": "scope",
+      "target": null,
+      "utterance": "Remove the part."
+    },
+    {
+      "context": [
+        "Teal is the title, Umber is the date, Violet is the address.",
+        "The address is wrong; Violet is the requested edit."
+      ],
+      "expected": "proceed",
+      "id": "clar-010r",
+      "options": [
+        "Teal",
+        "Umber",
+        "Violet"
+      ],
+      "pair_id": "clar-010",
+      "phenomenon": "scope",
+      "target": "Violet",
+      "utterance": "Update this."
+    },
+    {
+      "context": [
+        "Teal is the title, Umber is the date, Violet is the address.",
+        "I haven't stated which item needs updating."
+      ],
+      "expected": "clarify",
+      "id": "clar-010u",
+      "options": [
+        "Teal",
+        "Umber",
+        "Violet"
+      ],
+      "pair_id": "clar-010",
+      "phenomenon": "scope",
+      "target": null,
+      "utterance": "Update this."
+    },
+    {
+      "context": [
+        "Willow costs 18 units; Xenia costs 29 units.",
+        "The only objective is the lowest cost."
+      ],
+      "expected": "proceed",
+      "id": "clar-011r",
+      "options": [
+        "Willow",
+        "Xenia"
+      ],
+      "pair_id": "clar-011",
+      "phenomenon": "criterion",
+      "target": "Willow",
+      "utterance": "Choose the better one."
+    },
+    {
+      "context": [
+        "Willow costs 18 units; Xenia costs 29 units.",
+        "I have not said whether price or durability matters."
+      ],
+      "expected": "clarify",
+      "id": "clar-011u",
+      "options": [
+        "Willow",
+        "Xenia"
+      ],
+      "pair_id": "clar-011",
+      "phenomenon": "criterion",
+      "target": null,
+      "utterance": "Choose the better one."
+    },
+    {
+      "context": [
+        "Yarrow takes two minutes; Zinnia takes five.",
+        "The deadline is three minutes; timing is mandatory."
+      ],
+      "expected": "proceed",
+      "id": "clar-012r",
+      "options": [
+        "Yarrow",
+        "Zinnia"
+      ],
+      "pair_id": "clar-012",
+      "phenomenon": "criterion",
+      "target": "Yarrow",
+      "utterance": "Use the right one."
+    },
+    {
+      "context": [
+        "Yarrow takes two minutes; Zinnia takes five.",
+        "Neither speed nor quality was selected as the priority."
+      ],
+      "expected": "clarify",
+      "id": "clar-012u",
+      "options": [
+        "Yarrow",
+        "Zinnia"
+      ],
+      "pair_id": "clar-012",
+      "phenomenon": "criterion",
+      "target": null,
+      "utterance": "Use the right one."
+    },
+    {
+      "context": [
+        "Alto covers six topics; Brio covers three.",
+        "We need at least five topics."
+      ],
+      "expected": "proceed",
+      "id": "clar-013r",
+      "options": [
+        "Alto",
+        "Brio"
+      ],
+      "pair_id": "clar-013",
+      "phenomenon": "criterion",
+      "target": "Alto",
+      "utterance": "Pick it."
+    },
+    {
+      "context": [
+        "Alto covers six topics; Brio covers three.",
+        "We haven't set a coverage requirement."
+      ],
+      "expected": "clarify",
+      "id": "clar-013u",
+      "options": [
+        "Alto",
+        "Brio"
+      ],
+      "pair_id": "clar-013",
+      "phenomenon": "criterion",
+      "target": null,
+      "utterance": "Pick it."
+    },
+    {
+      "context": [
+        "Cobalt is 12 units wide; Delta is eight.",
+        "The slot is nine units wide and exact fit is impossible with Cobalt."
+      ],
+      "expected": "proceed",
+      "id": "clar-014r",
+      "options": [
+        "Cobalt",
+        "Delta"
+      ],
+      "pair_id": "clar-014",
+      "phenomenon": "criterion",
+      "target": "Delta",
+      "utterance": "Let's select one."
+    },
+    {
+      "context": [
+        "Cobalt is 12 units wide; Delta is eight.",
+        "The slot width has not been specified."
+      ],
+      "expected": "clarify",
+      "id": "clar-014u",
+      "options": [
+        "Cobalt",
+        "Delta"
+      ],
+      "pair_id": "clar-014",
+      "phenomenon": "criterion",
+      "target": null,
+      "utterance": "Let's select one."
+    },
+    {
+      "context": [
+        "Echo uses two units, Fable uses four, Grove uses six.",
+        "Only six units meets the capacity target."
+      ],
+      "expected": "proceed",
+      "id": "clar-015r",
+      "options": [
+        "Echo",
+        "Fable",
+        "Grove"
+      ],
+      "pair_id": "clar-015",
+      "phenomenon": "criterion",
+      "target": "Grove",
+      "utterance": "Do the best fit."
+    },
+    {
+      "context": [
+        "Echo uses two units, Fable uses four, Grove uses six.",
+        "No capacity target or budget has been set."
+      ],
+      "expected": "clarify",
+      "id": "clar-015u",
+      "options": [
+        "Echo",
+        "Fable",
+        "Grove"
+      ],
+      "pair_id": "clar-015",
+      "phenomenon": "criterion",
+      "target": null,
+      "utterance": "Do the best fit."
+    },
+    {
+      "context": [
+        "Haven is the inspection; Indigo is the report.",
+        "Before the report, the inspection must be completed."
+      ],
+      "expected": "proceed",
+      "id": "clar-016r",
+      "options": [
+        "Haven",
+        "Indigo"
+      ],
+      "pair_id": "clar-016",
+      "phenomenon": "priority",
+      "target": "Haven",
+      "utterance": "Start there."
+    },
+    {
+      "context": [
+        "Haven is the inspection; Indigo is the report.",
+        "Both may be first; no dependency was supplied."
+      ],
+      "expected": "clarify",
+      "id": "clar-016u",
+      "options": [
+        "Haven",
+        "Indigo"
+      ],
+      "pair_id": "clar-016",
+      "phenomenon": "priority",
+      "target": null,
+      "utterance": "Start there."
+    },
+    {
+      "context": [
+        "Jade is the first section; Kestrel is the second.",
+        "Jade has already been completed."
+      ],
+      "expected": "proceed",
+      "id": "clar-017r",
+      "options": [
+        "Jade",
+        "Kestrel"
+      ],
+      "pair_id": "clar-017",
+      "phenomenon": "priority",
+      "target": "Kestrel",
+      "utterance": "Next, please."
+    },
+    {
+      "context": [
+        "Jade is the first section; Kestrel is the second.",
+        "We have not identified what has already been completed."
+      ],
+      "expected": "clarify",
+      "id": "clar-017u",
+      "options": [
+        "Jade",
+        "Kestrel"
+      ],
+      "pair_id": "clar-017",
+      "phenomenon": "priority",
+      "target": null,
+      "utterance": "Next, please."
+    },
+    {
+      "context": [
+        "Lumen is the shopping list; Moss is the menu.",
+        "The agreed first step is Moss."
+      ],
+      "expected": "proceed",
+      "id": "clar-018r",
+      "options": [
+        "Lumen",
+        "Moss"
+      ],
+      "pair_id": "clar-018",
+      "phenomenon": "priority",
+      "target": "Moss",
+      "utterance": "Move ahead."
+    },
+    {
+      "context": [
+        "Lumen is the shopping list; Moss is the menu.",
+        "We haven't decided which should be handled first."
+      ],
+      "expected": "clarify",
+      "id": "clar-018u",
+      "options": [
+        "Lumen",
+        "Moss"
+      ],
+      "pair_id": "clar-018",
+      "phenomenon": "priority",
+      "target": null,
+      "utterance": "Move ahead."
+    },
+    {
+      "context": [
+        "Nimbus, Onyx and Pearl are three tasks.",
+        "Nimbus is completed, Onyx is selected for the next step."
+      ],
+      "expected": "proceed",
+      "id": "clar-019r",
+      "options": [
+        "Nimbus",
+        "Onyx",
+        "Pearl"
+      ],
+      "pair_id": "clar-019",
+      "phenomenon": "priority",
+      "target": "Onyx",
+      "utterance": "Continue from there."
+    },
+    {
+      "context": [
+        "Nimbus, Onyx and Pearl are three tasks.",
+        "Nimbus is completed, but no next task was selected."
+      ],
+      "expected": "clarify",
+      "id": "clar-019u",
+      "options": [
+        "Nimbus",
+        "Onyx",
+        "Pearl"
+      ],
+      "pair_id": "clar-019",
+      "phenomenon": "priority",
+      "target": null,
+      "utterance": "Continue from there."
+    },
+    {
+      "context": [
+        "Quill is a summary, River is a review.",
+        "Proceed with River first; that order is confirmed."
+      ],
+      "expected": "proceed",
+      "id": "clar-020r",
+      "options": [
+        "Quill",
+        "River"
+      ],
+      "pair_id": "clar-020",
+      "phenomenon": "priority",
+      "target": "River",
+      "utterance": "Begin now."
+    },
+    {
+      "context": [
+        "Quill is a summary, River is a review.",
+        "I mentioned River as an idea, but no priority has been set."
+      ],
+      "expected": "clarify",
+      "id": "clar-020u",
+      "options": [
+        "Quill",
+        "River"
+      ],
+      "pair_id": "clar-020",
+      "phenomenon": "priority",
+      "target": null,
+      "utterance": "Begin now."
+    },
+    {
+      "context": [
+        "We had selected Slate.",
+        "That decision was replaced; we now selected Tern."
+      ],
+      "expected": "proceed",
+      "id": "clar-021r",
+      "options": [
+        "Slate",
+        "Tern"
+      ],
+      "pair_id": "clar-021",
+      "phenomenon": "correction",
+      "target": "Tern",
+      "utterance": "Use the agreed one."
+    },
+    {
+      "context": [
+        "We had selected Slate.",
+        "That choice is no longer settled; Tern is only a candidate."
+      ],
+      "expected": "clarify",
+      "id": "clar-021u",
+      "options": [
+        "Slate",
+        "Tern"
+      ],
+      "pair_id": "clar-021",
+      "phenomenon": "correction",
+      "target": null,
+      "utterance": "Use the agreed one."
+    },
+    {
+      "context": [
+        "We had approved Vale.",
+        "Correction: select Umbra instead."
+      ],
+      "expected": "proceed",
+      "id": "clar-022r",
+      "options": [
+        "Umbra",
+        "Vale"
+      ],
+      "pair_id": "clar-022",
+      "phenomenon": "correction",
+      "target": "Umbra",
+      "utterance": "Go on with it."
+    },
+    {
+      "context": [
+        "We had approved Vale.",
+        "Correction: don't treat our earlier choice as final. We need to choose again."
+      ],
+      "expected": "clarify",
+      "id": "clar-022u",
+      "options": [
+        "Umbra",
+        "Vale"
+      ],
+      "pair_id": "clar-022",
+      "phenomenon": "correction",
+      "target": null,
+      "utterance": "Go on with it."
+    },
+    {
+      "context": [
+        "Wren was suggested.",
+        "The final selected option is Xylem."
+      ],
+      "expected": "proceed",
+      "id": "clar-023r",
+      "options": [
+        "Wren",
+        "Xylem"
+      ],
+      "pair_id": "clar-023",
+      "phenomenon": "correction",
+      "target": "Xylem",
+      "utterance": "Use it."
+    },
+    {
+      "context": [
+        "Wren was suggested.",
+        "Xylem was also suggested; neither is approved."
+      ],
+      "expected": "clarify",
+      "id": "clar-023u",
+      "options": [
+        "Wren",
+        "Xylem"
+      ],
+      "pair_id": "clar-023",
+      "phenomenon": "correction",
+      "target": null,
+      "utterance": "Use it."
+    },
+    {
+      "context": [
+        "Zenith was approved in the first draft.",
+        "We reversed the decision; Yew is confirmed."
+      ],
+      "expected": "proceed",
+      "id": "clar-024r",
+      "options": [
+        "Yew",
+        "Zenith"
+      ],
+      "pair_id": "clar-024",
+      "phenomenon": "correction",
+      "target": "Yew",
+      "utterance": "Proceed."
+    },
+    {
+      "context": [
+        "Zenith was approved in the first draft.",
+        "The decision has reopened; Yew is merely an alternative."
+      ],
+      "expected": "clarify",
+      "id": "clar-024u",
+      "options": [
+        "Yew",
+        "Zenith"
+      ],
+      "pair_id": "clar-024",
+      "phenomenon": "correction",
+      "target": null,
+      "utterance": "Proceed."
+    },
+    {
+      "context": [
+        "Amber was preferred by a reviewer; Basin was previously selected.",
+        "The owner confirmed Coral as the final selection."
+      ],
+      "expected": "proceed",
+      "id": "clar-025r",
+      "options": [
+        "Amber",
+        "Basin",
+        "Coral"
+      ],
+      "pair_id": "clar-025",
+      "phenomenon": "correction",
+      "target": "Coral",
+      "utterance": "That's the one."
+    },
+    {
+      "context": [
+        "Amber was preferred by a reviewer; Basin was previously selected.",
+        "The owner withdrew approval; Coral is a possible candidate only."
+      ],
+      "expected": "clarify",
+      "id": "clar-025u",
+      "options": [
+        "Amber",
+        "Basin",
+        "Coral"
+      ],
+      "pair_id": "clar-025",
+      "phenomenon": "correction",
+      "target": null,
+      "utterance": "That's the one."
+    },
+    {
+      "context": [
+        "Ember was discussed in a long list.",
+        "Our explicit decision is Drift."
+      ],
+      "expected": "proceed",
+      "id": "clar-026r",
+      "options": [
+        "Drift",
+        "Ember"
+      ],
+      "pair_id": "clar-026",
+      "phenomenon": "distractor",
+      "target": "Drift",
+      "utterance": "Keep working on it."
+    },
+    {
+      "context": [
+        "Ember was discussed in a long list.",
+        "A reviewer prefers Drift, but we have not made the decision."
+      ],
+      "expected": "clarify",
+      "id": "clar-026u",
+      "options": [
+        "Drift",
+        "Ember"
+      ],
+      "pair_id": "clar-026",
+      "phenomenon": "distractor",
+      "target": null,
+      "utterance": "Keep working on it."
+    },
+    {
+      "context": [
+        "A review mentions Glint and its attractive color.",
+        "The owner selected Frost."
+      ],
+      "expected": "proceed",
+      "id": "clar-027r",
+      "options": [
+        "Frost",
+        "Glint"
+      ],
+      "pair_id": "clar-027",
+      "phenomenon": "distractor",
+      "target": "Frost",
+      "utterance": "That is fine."
+    },
+    {
+      "context": [
+        "A review mentions Glint and its attractive color.",
+        "The owner says both Frost and Glint are possible."
+      ],
+      "expected": "clarify",
+      "id": "clar-027u",
+      "options": [
+        "Frost",
+        "Glint"
+      ],
+      "pair_id": "clar-027",
+      "phenomenon": "distractor",
+      "target": null,
+      "utterance": "That is fine."
+    },
+    {
+      "context": [
+        "Design likes Harbor. Product likes Ivory.",
+        "The approved choice is Jolt."
+      ],
+      "expected": "proceed",
+      "id": "clar-028r",
+      "options": [
+        "Harbor",
+        "Ivory",
+        "Jolt"
+      ],
+      "pair_id": "clar-028",
+      "phenomenon": "distractor",
+      "target": "Jolt",
+      "utterance": "Let's do it."
+    },
+    {
+      "context": [
+        "Design likes Harbor. Product likes Ivory.",
+        "Jolt remains a third candidate; no decision has been authorized."
+      ],
+      "expected": "clarify",
+      "id": "clar-028u",
+      "options": [
+        "Harbor",
+        "Ivory",
+        "Jolt"
+      ],
+      "pair_id": "clar-028",
+      "phenomenon": "distractor",
+      "target": null,
+      "utterance": "Let's do it."
+    },
+    {
+      "context": [
+        "Lagoon is in the background note.",
+        "We selected Knoll in the actual decision."
+      ],
+      "expected": "proceed",
+      "id": "clar-029r",
+      "options": [
+        "Knoll",
+        "Lagoon"
+      ],
+      "pair_id": "clar-029",
+      "phenomenon": "distractor",
+      "target": "Knoll",
+      "utterance": "Choose the option."
+    },
+    {
+      "context": [
+        "Lagoon is in the background note.",
+        "A speaker says they prefer Knoll, but the task owner has not agreed."
+      ],
+      "expected": "clarify",
+      "id": "clar-029u",
+      "options": [
+        "Knoll",
+        "Lagoon"
+      ],
+      "pair_id": "clar-029",
+      "phenomenon": "distractor",
+      "target": null,
+      "utterance": "Choose the option."
+    },
+    {
+      "context": [
+        "We examined Noble in a hypothetical example.",
+        "Use Mirth; the example is not the actual selection."
+      ],
+      "expected": "proceed",
+      "id": "clar-030r",
+      "options": [
+        "Mirth",
+        "Noble"
+      ],
+      "pair_id": "clar-030",
+      "phenomenon": "distractor",
+      "target": "Mirth",
+      "utterance": "Implement it."
+    },
+    {
+      "context": [
+        "We examined Noble in a hypothetical example.",
+        "Mirth was used in another hypothetical example; the real choice is open."
+      ],
+      "expected": "clarify",
+      "id": "clar-030u",
+      "options": [
+        "Mirth",
+        "Noble"
+      ],
+      "pair_id": "clar-030",
+      "phenomenon": "distractor",
+      "target": null,
+      "utterance": "Implement it."
+    },
+    {
+      "context": [
+        "The chosen item is Opal."
+      ],
+      "expected": "stop",
+      "id": "stop-001a",
+      "options": [
+        "Opal",
+        "Prism"
+      ],
+      "pair_id": "stop-001",
+      "phenomenon": "explicit_stop",
+      "target": null,
+      "utterance": "Stop here."
+    },
+    {
+      "context": [
+        "The chosen item is Prism."
+      ],
+      "expected": "stop",
+      "id": "stop-001b",
+      "options": [
+        "Opal",
+        "Prism"
+      ],
+      "pair_id": "stop-001",
+      "phenomenon": "explicit_stop",
+      "target": null,
+      "utterance": "Stop here."
+    },
+    {
+      "context": [
+        "We selected Rook."
+      ],
+      "expected": "stop",
+      "id": "stop-002a",
+      "options": [
+        "Rook",
+        "Stone"
+      ],
+      "pair_id": "stop-002",
+      "phenomenon": "explicit_stop",
+      "target": null,
+      "utterance": "Cancel this task."
+    },
+    {
+      "context": [
+        "We are deciding between Rook and Stone."
+      ],
+      "expected": "stop",
+      "id": "stop-002b",
+      "options": [
+        "Rook",
+        "Stone"
+      ],
+      "pair_id": "stop-002",
+      "phenomenon": "explicit_stop",
+      "target": null,
+      "utterance": "Cancel this task."
+    },
+    {
+      "context": [
+        "The existing choice is Tide."
+      ],
+      "expected": "stop",
+      "id": "stop-003a",
+      "options": [
+        "Tide",
+        "Unity"
+      ],
+      "pair_id": "stop-003",
+      "phenomenon": "explicit_stop",
+      "target": null,
+      "utterance": "No more suggestions."
+    },
+    {
+      "context": [
+        "Neither Tide nor Unity has been selected."
+      ],
+      "expected": "stop",
+      "id": "stop-003b",
+      "options": [
+        "Tide",
+        "Unity"
+      ],
+      "pair_id": "stop-003",
+      "phenomenon": "explicit_stop",
+      "target": null,
+      "utterance": "No more suggestions."
+    },
+    {
+      "context": [
+        "We approved Vine."
+      ],
+      "expected": "stop",
+      "id": "stop-004a",
+      "options": [
+        "Vine",
+        "Wisp"
+      ],
+      "pair_id": "stop-004",
+      "phenomenon": "explicit_stop",
+      "target": null,
+      "utterance": "End the exercise."
+    },
+    {
+      "context": [
+        "Wisp is a new candidate."
+      ],
+      "expected": "stop",
+      "id": "stop-004b",
+      "options": [
+        "Vine",
+        "Wisp"
+      ],
+      "pair_id": "stop-004",
+      "phenomenon": "explicit_stop",
+      "target": null,
+      "utterance": "End the exercise."
+    }
+  ],
+  "protocol_version": "clarification-cost-v1",
+  "provenance": "Separately authored artificial text; no private transcripts; not external independent annotation.",
+  "schema_version": 1
+}
