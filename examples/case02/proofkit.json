@@ -1,0 +1,107 @@
+{
+  "source": "https://tomdlabs.com/blog/imagination-and-misleading-cues/",
+  "source_title": "The two faces of AI improvisation",
+  "claims": [
+    {
+      "id": "E1",
+      "text": "In the synthetic unfamiliar-transition condition, completion increased from 49% to 77% with an imagination mechanism.",
+      "numbers": [
+        "49",
+        "77"
+      ]
+    },
+    {
+      "id": "E2",
+      "text": "With misleading cues, synthetic completion fell from 70% to 42%.",
+      "numbers": [
+        "70",
+        "42"
+      ]
+    },
+    {
+      "id": "E3",
+      "text": "The research asks if a decision system can detect changes in cue reliability early enough to adapt.",
+      "numbers": []
+    }
+  ],
+  "outputs": [
+    {
+      "type": "Short video brief",
+      "title": "When imagination becomes a trap",
+      "body": "A synthetic decision task rose from 49% to 77% in one condition. Misleading cues flipped the result: 70% to 42%. What changed?",
+      "cite": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "type": "Carousel outline",
+      "title": "One hypothesis. Two environments.",
+      "body": "Slide 1: could a new plan outperform feedback? Slide 2: unfamiliar transition, 49% \u2192 77%. Slide 3: misleading cue, 70% \u2192 42%. Slide 4: what would reliable evidence look like?",
+      "cite": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "type": "Source card",
+      "title": "A number is not a guarantee",
+      "body": "These are synthetic completion rates from the project. The experiment does not measure income, general AI intelligence, or commercial model performance.",
+      "cite": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "type": "Research post",
+      "title": "Why an AI should be able to revise its assumptions",
+      "body": "The research question is whether a system can adjust when cues become misleading. Explore the original method before making claims about real deployment.",
+      "cite": [
+        "E3"
+      ]
+    },
+    {
+      "type": "Audience question",
+      "title": "What evidence would make you change your plan?",
+      "body": "If the same approach improves one synthetic condition and fails another, how should a decision system decide when to trust a cue?",
+      "cite": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "tool": "Short video brief",
+      "passed": true
+    },
+    {
+      "tool": "Carousel outline",
+      "passed": true
+    },
+    {
+      "tool": "Source card",
+      "passed": true
+    },
+    {
+      "tool": "Research post",
+      "passed": true
+    },
+    {
+      "tool": "Audience question",
+      "passed": true
+    }
+  ],
+  "bad": {
+    "type": "Rejected draft",
+    "title": "Invented claim",
+    "body": "This system guarantees 100% completion.",
+    "cite": [
+      "E1"
+    ]
+  },
+  "bad_rejected": true,
+  "hash": "0123db9fd651"
+}

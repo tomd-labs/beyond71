@@ -46,6 +46,10 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 - A dependency-free browser demo with reproducible seeded interactions and JSON export. Open `docs/demo/index.html` directly or use a static server.
 - A growing regression test suite and contributor-oriented research roadmap.
 
+## CASE 02 — Beyond Money: autonomous value creation
+
+[Read the new research case](docs/case-02-value-creation.md) and [reproduce the pilots](examples/case02/). Two deterministic local prototypes investigate evidence-grounded artifacts. The first separates six fictional claims (3 supported, 2 contradicted, 1 unverified). The second passes five narrow numeric-provenance checks, but a follow-up diagnostic falsely accepts four of seven deliberately invalid statements. The report publishes these failures, raw fixtures, code and a proposed held-out autonomous-agent evaluation. No live-model autonomy, commercial demand or revenue is demonstrated.
+
 ## New research framework: Open-Context Improvisation
 
 **The goal is defined. The way is discovered.** [Read the research note](docs/open-context-improvisation.md): a qualitative analysis of premature interpretation, initiative, active perception and adaptation, linked to reproducible synthetic results and proposed experiments on cross-environment transfer and conversational context. Two follow-up pilots now have reproducible results: [cross-family improvisation](docs/transfer-experiment.md) (700 matched synthetic worlds) and [conversational context](docs/dialogue-experiment.md) (56 synthetic action-label cases). Both report negative results; the dialogue pilot is a reference-policy benchmark, not an LLM or human evaluation.

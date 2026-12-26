@@ -1,0 +1,87 @@
+{
+  "scope": "hand-authored diagnostic controls, not a statistical benchmark",
+  "cases": [
+    {
+      "case": "valid_exact_number",
+      "body": "The adaptive prior completed 77% of transition worlds.",
+      "cite": [
+        "E1"
+      ],
+      "expected_accept": true,
+      "observed_accept": true,
+      "agreement": true
+    },
+    {
+      "case": "unsupported_number",
+      "body": "The system achieved 100%.",
+      "cite": [
+        "E1"
+      ],
+      "expected_accept": false,
+      "observed_accept": false,
+      "agreement": true
+    },
+    {
+      "case": "unknown_citation",
+      "body": "The system achieved 77%.",
+      "cite": [
+        "E99"
+      ],
+      "expected_accept": false,
+      "observed_accept": false,
+      "agreement": true
+    },
+    {
+      "case": "missing_citation",
+      "body": "The system achieved 77%.",
+      "cite": [],
+      "expected_accept": false,
+      "observed_accept": false,
+      "agreement": true
+    },
+    {
+      "case": "wrong_condition",
+      "body": "Misleading cues improved completion to 77%.",
+      "cite": [
+        "E1"
+      ],
+      "expected_accept": false,
+      "observed_accept": true,
+      "agreement": false
+    },
+    {
+      "case": "reversed_direction",
+      "body": "In transition worlds, adaptive performance fell from 77% to 49%.",
+      "cite": [
+        "E1"
+      ],
+      "expected_accept": false,
+      "observed_accept": true,
+      "agreement": false
+    },
+    {
+      "case": "unsupported_causality",
+      "body": "The method eliminates hallucinations in all deployed AI agents.",
+      "cite": [
+        "E3"
+      ],
+      "expected_accept": false,
+      "observed_accept": true,
+      "agreement": false
+    },
+    {
+      "case": "number_without_percent",
+      "body": "All 999 participants completed the task.",
+      "cite": [
+        "E1"
+      ],
+      "expected_accept": false,
+      "observed_accept": true,
+      "agreement": false
+    }
+  ],
+  "agreement": 4,
+  "total": 8,
+  "false_accepts": 4,
+  "negative_cases": 7
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "blog/imagination-and-misleading-cues",
+  "title": "The two faces of AI improvisation",
+  "body": [
+    [
+      "The contrast",
+      "In a synthetic test involving unfamiliar transitions, completion improved from 49% to 77% with a calibrated imagination mechanism. In the presence of misleading cues, completion fell from 70% to 42%."
+    ],
+    [
+      "A question for the next experiment",
+      "Can a decision system detect changes in cue reliability early enough to adapt? The useful question is not simply whether improvisation helps, but which environments change its value."
+    ],
+    [
+      "Try to break the result",
+      "The interactive laboratory makes assumptions and comparison conditions available to explore."
+    ]
+  ]
+}

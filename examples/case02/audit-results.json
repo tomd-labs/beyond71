@@ -1,0 +1,47 @@
+{
+  "fictional_fixture": true,
+  "mechanism": "deterministic exact field comparison, not an LLM assessment",
+  "counts": {
+    "SUPPORTED": 3,
+    "CONTRADICTED": 2,
+    "UNVERIFIED": 1
+  },
+  "records": [
+    {
+      "id": "01",
+      "claim": "The market opens at 8 AM.",
+      "source": "8 AM",
+      "status": "SUPPORTED"
+    },
+    {
+      "id": "02",
+      "claim": "The market closes at 6 PM.",
+      "source": "4 PM",
+      "status": "CONTRADICTED"
+    },
+    {
+      "id": "03",
+      "claim": "It opens on Saturday.",
+      "source": "open",
+      "status": "SUPPORTED"
+    },
+    {
+      "id": "04",
+      "claim": "It opens on Sunday.",
+      "source": "closed",
+      "status": "CONTRADICTED"
+    },
+    {
+      "id": "05",
+      "claim": "Entry is free.",
+      "source": "free",
+      "status": "SUPPORTED"
+    },
+    {
+      "id": "06",
+      "claim": "Delivery is available.",
+      "source": null,
+      "status": "UNVERIFIED"
+    }
+  ]
+}
