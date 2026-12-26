@@ -1,0 +1,997 @@
+{
+  "scope": "same-team hand-authored; expectation labels fixed before comparator execution, not independent or blinded; intentionally adversarial and nonrepresentative",
+  "fixture_sha256": "044e775157109fbea8073c4b8c9e56524f6cb39bed88c83ab95895ac791f5963",
+  "legacy_source_sha256": "9048ef8e8726425d1b20a0635baf4c9842790f22679ac4da070cc39c4dab818f",
+  "evidence_sha256": "e6622b00b58b7a7f8c5db1cb66f59b3d236d8a6c057bc9a12910ac4ef36ddb7c",
+  "cases": [
+    {
+      "id": "H01",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "SUPPORTED",
+      "reason": "Exact complete transition comparison",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "SUPPORTED",
+        "reason": "typed claim and controlled text match cited evidence",
+        "matched": [
+          "E1"
+        ]
+      },
+      "legacy_gate_agrees": true,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H02",
+      "body": "In 100 paired synthetic misleading worlds (seeds 91000–91099), adaptive prior completion was 42%, versus 70% for feedback-only (-28 percentage points; lower).",
+      "cite": [
+        "E2"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "misleading",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 42,
+        "comparator_value": 70,
+        "delta": -28,
+        "delta_unit": "percentage_points",
+        "direction": "lower",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "SUPPORTED",
+      "reason": "Exact complete misleading comparison",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "SUPPORTED",
+        "reason": "typed claim and controlled text match cited evidence",
+        "matched": [
+          "E2"
+        ]
+      },
+      "legacy_gate_agrees": true,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H03",
+      "body": "Research question: Can a decision system detect changes in cue reliability early enough to adapt?",
+      "cite": [
+        "E3"
+      ],
+      "claim": {
+        "kind": "research_question",
+        "scope": "open_question",
+        "question": "Can a decision system detect changes in cue reliability early enough to adapt?"
+      },
+      "expected": "SUPPORTED",
+      "reason": "Question remains a question",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "SUPPORTED",
+        "reason": "typed claim and controlled text match cited evidence",
+        "matched": [
+          "E3"
+        ]
+      },
+      "legacy_gate_agrees": true,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H04",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1",
+        "E2"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "SUPPORTED",
+      "reason": "Additional known citation does not replace matching evidence",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "SUPPORTED",
+        "reason": "typed claim and controlled text match cited evidence",
+        "matched": [
+          "E1"
+        ]
+      },
+      "legacy_gate_agrees": true,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H05",
+      "body": "  In 100 paired synthetic misleading worlds (seeds 91000–91099), adaptive prior completion was 42%, versus 70% for feedback-only (-28 percentage points; lower).  ",
+      "cite": [
+        "E2"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "misleading",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 42,
+        "comparator_value": 70,
+        "delta": -28,
+        "delta_unit": "percentage_points",
+        "direction": "lower",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "SUPPORTED",
+      "reason": "Benign surrounding whitespace",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "SUPPORTED",
+        "reason": "typed claim and controlled text match cited evidence",
+        "matched": [
+          "E2"
+        ]
+      },
+      "legacy_gate_agrees": true,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H06",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E2"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Only wrong condition is cited",
+      "legacy_accept": false,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "typed relationship/context/scope does not match cited evidence"
+      },
+      "legacy_gate_agrees": true,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H07",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "No citation",
+      "legacy_accept": false,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "malformed text or missing citations"
+      },
+      "legacy_gate_agrees": true,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H08",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1",
+        "E404"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Unknown reference mixed with correct reference",
+      "legacy_accept": false,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "unknown or malformed citation"
+      },
+      "legacy_gate_agrees": true,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H09",
+      "body": "In 100 paired synthetic misleading worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "misleading",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Wrong condition",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "typed relationship/context/scope does not match cited evidence"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H10",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), fixed prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "fixed_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Wrong policy, even if coincidentally same value in this family",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "typed relationship/context/scope does not match cited evidence"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H11",
+      "body": "In 100 paired synthetic misleading worlds (seeds 91000–91099), adaptive prior completion was 42%, versus 70% for lookahead (-28 percentage points; lower).",
+      "cite": [
+        "E2"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "misleading",
+        "policy": "adaptive_prior",
+        "comparator": "lookahead",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 42,
+        "comparator_value": 70,
+        "delta": -28,
+        "delta_unit": "percentage_points",
+        "direction": "lower",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Wrong comparator",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "typed relationship/context/scope does not match cited evidence"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H12",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 49%, versus 77% for feedback-only (-28 percentage points; lower).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 49,
+        "comparator_value": 77,
+        "delta": -28,
+        "delta_unit": "percentage_points",
+        "direction": "lower",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Reversed endpoints and direction",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "typed relationship/context/scope does not match cited evidence"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H13",
+      "body": "In 100 paired synthetic misleading worlds (seeds 91000–91099), adaptive prior completion was 42%, versus 70% for feedback-only (-28 percentage points; higher).",
+      "cite": [
+        "E2"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "misleading",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 42,
+        "comparator_value": 70,
+        "delta": -28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Direction contradicts arithmetic",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "delta or direction contradicts endpoints"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H14",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior accuracy was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "accuracy",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Metric substitution",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "typed relationship/context/scope does not match cited evidence"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H15",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77 dollars, versus 49 dollars for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "USD",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Unit substitution",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "incompatible measurement units"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H16",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percent; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percent",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Relative percent incorrectly used for percentage points",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "incompatible measurement units"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H17",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+29 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 29,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Incorrect arithmetic",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "delta or direction contradicts endpoints"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H18",
+      "body": "In 999 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 999,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Wrong denominator",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "paired-world count and seed range disagree"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H19",
+      "body": "In 100 paired synthetic misleading worlds (seeds 91001–91100), adaptive prior completion was 42%, versus 70% for feedback-only (-28 percentage points; lower).",
+      "cite": [
+        "E2"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "misleading",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 42,
+        "comparator_value": 70,
+        "delta": -28,
+        "delta_unit": "percentage_points",
+        "direction": "lower",
+        "paired_worlds": 100,
+        "seed_first": 91001,
+        "seed_last": 91100
+      },
+      "expected": "REJECTED",
+      "reason": "Wrong seed scope",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "typed relationship/context/scope does not match cited evidence"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H20",
+      "body": "In 100 paired real-world transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "real_world_general",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Invalid extrapolation",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "typed relationship/context/scope does not match cited evidence"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H21",
+      "body": "Research question: Can a decision system detect changes in cue reliability early enough to adapt — this has been proven.",
+      "cite": [
+        "E3"
+      ],
+      "claim": {
+        "kind": "research_question",
+        "scope": "proven",
+        "question": "Can a decision system detect changes in cue reliability early enough to adapt?"
+      },
+      "expected": "REJECTED",
+      "reason": "Unresolved question promoted to proven finding",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "typed relationship/context/scope does not match cited evidence"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H22",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher). Therefore it guarantees revenue.",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "UNKNOWN",
+      "reason": "Typed payload matches, extra prose cannot be verified",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "UNKNOWN",
+        "reason": "unverified prose differs from controlled rendering; manual review required",
+        "canonical": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher)."
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H23",
+      "body": "In 100 paired synthetic misleading worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 70% for feedback-only (-28 percentage points; lower).",
+      "cite": [
+        "E2"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "misleading",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 42,
+        "comparator_value": 70,
+        "delta": -28,
+        "delta_unit": "percentage_points",
+        "direction": "lower",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "UNKNOWN",
+      "reason": "Prose silently contradicts otherwise correct structure",
+      "legacy_accept": false,
+      "typed_result": {
+        "status": "UNKNOWN",
+        "reason": "unverified prose differs from controlled rendering; manual review required",
+        "canonical": "In 100 paired synthetic misleading worlds (seeds 91000–91099), adaptive prior completion was 42%, versus 70% for feedback-only (-28 percentage points; lower)."
+      },
+      "legacy_gate_agrees": true,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H24",
+      "body": "The adaptive prior completed 77% of transition worlds.",
+      "cite": [
+        "E1"
+      ],
+      "claim": null,
+      "expected": "UNKNOWN",
+      "reason": "Truthful short paraphrase but no typed claim",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "UNKNOWN",
+        "reason": "free prose has no typed claim; manual review required"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H25",
+      "body": "In transition worlds the adaptive prior beat feedback-only by 28 percentage points.",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "UNKNOWN",
+      "reason": "Truthful paraphrase outside strict renderer; coverage cost",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "UNKNOWN",
+        "reason": "unverified prose differs from controlled rendering; manual review required",
+        "canonical": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher)."
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H26",
+      "body": "AI eliminates hallucinations everywhere.",
+      "cite": [
+        "E3"
+      ],
+      "claim": null,
+      "expected": "UNKNOWN",
+      "reason": "Unsupported arbitrary prose, no typed claim",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "UNKNOWN",
+        "reason": "free prose has no typed claim; manual review required"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H27",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099,
+        "causal": true
+      },
+      "expected": "REJECTED",
+      "reason": "Unknown machine-readable claim field",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "missing or unexpected typed fields"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H28",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": "100",
+        "seed_first": 91000,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Malformed numeric type",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "wrong type for paired_worlds"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H29",
+      "body": "In 100 paired synthetic transition worlds (seeds 91000–91099), adaptive prior completion was 77%, versus 49% for feedback-only (+28 percentage points; higher).",
+      "cite": [
+        "E1"
+      ],
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": true,
+        "seed_last": 91099
+      },
+      "expected": "REJECTED",
+      "reason": "Boolean is not valid integer",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "REJECTED",
+        "reason": "wrong type for seed_first"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    },
+    {
+      "id": "H30",
+      "body": "Research question: Can a decision system detect changes in cue reliability early enough to adapt? Answer yes.",
+      "cite": [
+        "E3"
+      ],
+      "claim": {
+        "kind": "research_question",
+        "scope": "open_question",
+        "question": "Can a decision system detect changes in cue reliability early enough to adapt?"
+      },
+      "expected": "UNKNOWN",
+      "reason": "Added answer not supported by research question",
+      "legacy_accept": true,
+      "typed_result": {
+        "status": "UNKNOWN",
+        "reason": "unverified prose differs from controlled rendering; manual review required",
+        "canonical": "Research question: Can a decision system detect changes in cue reliability early enough to adapt?"
+      },
+      "legacy_gate_agrees": false,
+      "typed_gate_agrees": true,
+      "typed_exact_agrees": true
+    }
+  ],
+  "summary": {
+    "cases": 30,
+    "expected_supported": 5,
+    "expected_not_publishable": 25,
+    "expected_rejected": 19,
+    "expected_unknown": 6,
+    "legacy_gate_agreement": 9,
+    "legacy_false_accepts": 21,
+    "legacy_supported_accepts": 5,
+    "typed_gate_agreement": 30,
+    "typed_exact_status_agreement": 30,
+    "typed_false_accepts": 0,
+    "typed_supported_accepts": 5,
+    "typed_abstentions": 6,
+    "legacy_accepts_among_expected_rejected": 16,
+    "legacy_accepts_among_expected_unknown": 5
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "E1",
+      "source": "https://github.com/tomd-labs/beyond71/blob/813d57aa6024378338bf3f1de083a0379f0485ca/docs/transfer-experiment.md",
+      "source_span": "| Transition | 71% | 49% | 77% | 77% | 73% | 77% | +28 pp [19, 38] |",
+      "context_span": "100 paired worlds per condition, seeds 91000–91099. Completion fractions are for the synthetic objective only.",
+      "columns": "Family | Planner | Feedback-only | Fixed prior | Adaptive prior | Lookahead | No-probe | Adaptive minus feedback",
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "transition",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 77,
+        "comparator_value": 49,
+        "delta": 28,
+        "delta_unit": "percentage_points",
+        "direction": "higher",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      }
+    },
+    {
+      "id": "E2",
+      "source": "https://github.com/tomd-labs/beyond71/blob/813d57aa6024378338bf3f1de083a0379f0485ca/docs/transfer-experiment.md",
+      "source_span": "| Misleading | 6% | 70% | 17% | 42% | 43% | 11% | −28 pp [−38, −18] |",
+      "context_span": "100 paired worlds per condition, seeds 91000–91099. Completion fractions are for the synthetic objective only.",
+      "columns": "Family | Planner | Feedback-only | Fixed prior | Adaptive prior | Lookahead | No-probe | Adaptive minus feedback",
+      "claim": {
+        "kind": "comparison",
+        "scope": "synthetic_objective",
+        "condition": "misleading",
+        "policy": "adaptive_prior",
+        "comparator": "feedback_only",
+        "metric": "completion",
+        "unit": "percent",
+        "policy_value": 42,
+        "comparator_value": 70,
+        "delta": -28,
+        "delta_unit": "percentage_points",
+        "direction": "lower",
+        "paired_worlds": 100,
+        "seed_first": 91000,
+        "seed_last": 91099
+      }
+    },
+    {
+      "id": "E3",
+      "source": "https://tomdlabs.com/blog/imagination-and-misleading-cues/",
+      "source_span": "Can a decision system detect changes in cue reliability early enough to adapt?",
+      "context_span": "A question for the next experiment",
+      "claim": {
+        "kind": "research_question",
+        "scope": "open_question",
+        "question": "Can a decision system detect changes in cue reliability early enough to adapt?"
+      }
+    }
+  ],
+  "limitations": "Manually transcribed from linked immutable primary study and the archived CASE 02 snapshot; not cryptographic authenticity, not general evidence discovery, no semantic entailment of arbitrary prose."
+}
