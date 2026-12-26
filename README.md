@@ -12,13 +12,16 @@
 
 [Experiment Studio](https://tomd-labs.github.io/beyond71/lab/) · [Live demo](https://tomd-labs.github.io/beyond71/demo/) · [Latest experiment](docs/escape-experiment.md) · [New research framework](docs/open-context-improvisation.md) · [Research roadmap](docs/roadmap.md) · [Join the discussion](https://github.com/tomd-labs/beyond71/discussions/4)
 
+[Documentation Wiki](https://github.com/tomd-labs/beyond71/wiki) · [Public project board](https://github.com/users/tomd-labs/projects/1) · [Install Beyond71 0.4.0](https://github.com/tomd-labs/beyond71/pkgs/container/beyond71) · [Security policy](SECURITY.md) · [Privacy and research data](PRIVACY.md)
+
 ## Start here
 
 | I want to… | Go here |
 | --- | --- |
 | Try the idea in my browser | [Interactive experience lab](https://tomd-labs.github.io/beyond71/demo/) |
 | See what actually worked (and what did not) | [The Last 71 Seconds](docs/escape-experiment.md) and [synthetic café experiment](docs/cafe-experiment.md) |
-| Reproduce the experiments | [Three-minute quickstart](#three-minute-quickstart) |
+| Reproduce the experiments | [Three-minute quickstart](#three-minute-quickstart) or [container package instructions](docs/container-package.md) |
+| Follow current research | [Wiki](https://github.com/tomd-labs/beyond71/wiki) and [public project board](https://github.com/users/tomd-labs/projects/1) |
 | Help build the next experiment | [Experiment challenge](docs/experiment-challenge.md), [contributing guide](CONTRIBUTING.md), [uncertainty calibration issue](https://github.com/tomd-labs/beyond71/issues/3) |
 
 **Open research question:** When does artificial imagination improve a decision, and when does it introduce noise? Our latest synthetic benchmark suggests the answer depends on context and uncertainty. We invite reproducible experiments and counterexamples, not just positive results.
@@ -56,7 +59,9 @@ The name retains Project 71's origin: inspired by a reported 71-day survival exp
 
 ## Model-response evaluation protocol
 
-[Evaluate real model responses](docs/dialogue-model-evaluation.md): a provider-neutral, versioned harness with 56 synthetic held-out challenge cases, separated scoring labels, matched prompts and blinded rating support. An exploratory same-family smoke check ingested three valid responses for **one case**, out of 48 planned pilot requests; it is not a confirmatory model comparison. Independent replication and a version-pinned full run are still needed.
+[Evaluate real model responses](docs/dialogue-model-evaluation.md): a provider-neutral, versioned harness with 56 synthetic held-out challenge cases, separated scoring labels, matched prompts and blinded rating support. An exploratory same-family smoke check ingested three valid responses for **one case**, out of 48 planned pilot requests; it is not a confirmatory model comparison. Independent replication is still needed.
+
+**New, measured local-model pilots (26 December):** [unconstrained pilot](docs/dialogue-local-model-pilot.md) and [structured-output follow-up](docs/dialogue-local-schema-pilot.md). Two cached 3B checkpoints (Qwen2.5 and Llama 3.2) answered 96 matched synthetic requests in each protocol. Without schema constraints, only 7/96 were strict-valid and 6/96 matched the authored action label. With JSON schema constraints, 96/96 were valid and 60/96 matched. This is an observed improvement in format compliance on the same cases, not proof of general reasoning or independent replication. Adaptive instructions were not consistently better across checkpoints. All raw results, code, frozen conditions, and failures are preserved.
 
 ## Two new controlled studies
 
