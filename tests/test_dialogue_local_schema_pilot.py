@@ -1,5 +1,6 @@
 """Audit frozen, real local responses without executing model servers/network."""
 import hashlib
+import copy
 import json
 from pathlib import Path
 import unittest
@@ -54,7 +55,17 @@ class LocalSchemaPilotTests(unittest.TestCase):
                 self.assertEqual(hashlib.sha256(raw.read_bytes()).hexdigest(),info["raw_http_sha256"])
                 result=summarize(plan,read_jsonl(path))
                 self.assertEqual(result["coverage_status_counts"],info["coverage_status_counts"])
-                self.assertEqual(result["summary_by_execution_kind"]["actual"],info["summary"])
+                # Python 3.12+ uses a compensated float summation while 3.10
+                # uses sequential summation. Only elapsed-millisecond sums
+                # may differ by machine rounding; all counts, token totals,
+                # labels, hashes and pair outcomes remain exact.
+                actual = copy.deepcopy(result["summary_by_execution_kind"]["actual"])
+                expected = copy.deepcopy(info["summary"])
+                for condition in actual:
+                    observed_ms = actual[condition]["metadata"]["elapsed_ms"].pop("total")
+                    recorded_ms = expected[condition]["metadata"]["elapsed_ms"].pop("total")
+                    self.assertAlmostEqual(observed_ms, recorded_ms, delta=1e-7)
+                self.assertEqual(actual, expected)
                 self.assertEqual(result["paired_by_execution_kind"]["actual"],info["matched_pairs"])
 
 
