@@ -1,14 +1,14 @@
-# Beyond71 — Intelligence Through Experience
+# Beyond71 — Adaptive decisions when no instructions exist
 
 [Beyond71 research overview — TOMD Labs](https://tomdlabs.com/research/beyond71/)
 
 ![Beyond71: a maze with alternate paths and the words The goal is defined. The way is discovered.](docs/assets/beyond71-cover.jpg)
 
-**Researching how a decision system can learn context-sensitive intuition from experience, imagine alternatives, and revise its decisions when the world changes.**
+**An unexpected situation. No predefined instructions. What happens next?**
 
-> **What if intelligence could learn from what has not happened yet?**
->
-> Beyond71 explores how imagined alternatives can become testable hypotheses, then examines which ones deserve our trust.
+Beyond71 is an open research prototype exploring how existing decision systems can adapt when an event was not anticipated. It investigates experience-based judgment, alternative generation, and revision from observed outcomes rather than assuming a predefined response exists.
+
+> **Intelligence Through Experience.** Beyond71 explores how imagined alternatives become testable hypotheses, then examines which ones deserve our trust.
 
 [Experiment Studio](https://tomd-labs.github.io/beyond71/lab/) · [Live demo](https://tomd-labs.github.io/beyond71/demo/) · [Latest experiment](docs/escape-experiment.md) · [New research framework](docs/open-context-improvisation.md) · [Research roadmap](docs/roadmap.md) · [Join the discussion](https://github.com/tomd-labs/beyond71/discussions/4)
 
@@ -106,7 +106,7 @@ The paired fixed-versus-adaptive benchmark is the first concrete expression of t
 
 ## Research question
 
-Can a system that observes outcomes, considers alternatives, and revises its beliefs make better decisions when a previously successful strategy stops working?
+Can an existing decision system navigate an unexpected situation without predefined instructions by observing outcomes, considering alternatives, and revising its beliefs?
 
 A conventional fixed policy maps each input context to a predetermined action. An adaptive policy keeps observations of previous outcomes, estimates the utility and uncertainty associated with each available action, and balances what has worked with exploring alternatives. Its knowledge changes as experience accumulates.
 
