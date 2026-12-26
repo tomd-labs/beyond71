@@ -1,0 +1,12 @@
+# Allow only the published simulator and its package metadata into the build context.
+**
+!project71/
+!project71/**
+!LICENSE
+!README.md
+!pyproject.toml
+!Dockerfile
+**/__pycache__/
+**/*.pyc
+**/.env
+**/.env.*
