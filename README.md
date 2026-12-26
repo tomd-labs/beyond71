@@ -22,6 +22,7 @@
 | See what actually worked (and what did not) | [The Last 71 Seconds](docs/escape-experiment.md) and [synthetic café experiment](docs/cafe-experiment.md) |
 | Reproduce the experiments | [Three-minute quickstart](#three-minute-quickstart) or [container package instructions](docs/container-package.md) |
 | Follow current research | [Wiki](https://github.com/tomd-labs/beyond71/wiki) and [public project board](https://github.com/users/tomd-labs/projects/1) |
+| Read research articles connected to reproducible experiments | [Research journal](docs/research-journal.md) |
 | Help build the next experiment | [Experiment challenge](docs/experiment-challenge.md), [contributing guide](CONTRIBUTING.md), [uncertainty calibration issue](https://github.com/tomd-labs/beyond71/issues/3) |
 
 **Open research question:** When does artificial imagination improve a decision, and when does it introduce noise? Our latest synthetic benchmark suggests the answer depends on context and uncertainty. We invite reproducible experiments and counterexamples, not just positive results.
