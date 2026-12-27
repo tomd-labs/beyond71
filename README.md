@@ -1,6 +1,6 @@
 # Beyond71 — Adaptive decisions when no instructions exist
 
-[Beyond71 research overview — TOMD Labs](https://tomdlabs.com/research/beyond71/)
+[Beyond71 CASE 04 — TOMD Labs](https://tomdlabs.com/research/beyond71/) · [Research notes and experiment](https://tomdlabs.com/research/beyond71/research-notes/) · [Try Magic Link](https://tomdlabs.com/magic-link/) · [Contribute to research](https://github.com/tomd-labs/beyond71/issues)
 
 ![Beyond71: a maze with alternate paths and the words The goal is defined. The way is discovered.](docs/assets/beyond71-cover.jpg)
 
