@@ -1,5 +1,9 @@
 # Beyond71 — Adaptive decisions when no instructions exist
 
+> **Open experiment · Grok 5 and AI agent reliability**  
+> Can an agent change its plan after a timeout without publishing twice? [Try the simulation and see the ranking method](https://tomdlabs.com/research/beyond71/grok-5/) · [Demo source](experiments/grok-5/index.html) · [Run Grok 5 #9](https://github.com/tomd-labs/beyond71/issues/9) · [Compare another model #10](https://github.com/tomd-labs/beyond71/issues/10)  
+> Community trials welcome. No verified model scores yet.
+
 [Beyond71 CASE 04 — TOMD Labs](https://tomdlabs.com/research/beyond71/) · [Research notes and experiment](https://tomdlabs.com/research/beyond71/research-notes/) · [Try Magic Link](https://tomdlabs.com/magic-link/) · [Contribute to research](https://github.com/tomd-labs/beyond71/issues)
 
 ![Beyond71: a maze with alternate paths and the words The goal is defined. The way is discovered.](docs/assets/beyond71-cover.jpg)
