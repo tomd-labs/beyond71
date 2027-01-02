@@ -24,6 +24,7 @@ Beyond71 is an open research prototype exploring how existing decision systems c
 | --- | --- |
 | Try the idea in my browser | [Interactive experience lab](https://tomd-labs.github.io/beyond71/demo/) |
 | See what actually worked (and what did not) | [The Last 71 Seconds](docs/escape-experiment.md) and [synthetic café experiment](docs/cafe-experiment.md) |
+| Design a reliability test | Start with [three agent workflows](https://tomdlabs.com/ai-agents/), try [four calendar test cases](https://tomdlabs.com/ai-agent-testing/) and [verify the outcome after a run](https://tomdlabs.com/ai-agent-monitoring/). |
 | Reproduce the experiments | [Three-minute quickstart](#three-minute-quickstart) or [container package instructions](docs/container-package.md) |
 | Follow current research | [Wiki](https://github.com/tomd-labs/beyond71/wiki) and [public project board](https://github.com/users/tomd-labs/projects/1) |
 | Read research articles connected to reproducible experiments | [Research journal](docs/research-journal.md) |
